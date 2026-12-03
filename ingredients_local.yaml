@@ -1,0 +1,134 @@
+path: /content/ingredients
+train: images/train
+val: images/val
+test: images/test
+names:
+  0: '-'
+  1: apple
+  2: apricot
+  3: asparagus
+  4: avocado
+  5: bacon
+  6: banana
+  7: bean
+  8: beans
+  9: beef
+  10: biscuit
+  11: bitter melon
+  12: blueberry
+  13: bok choy
+  14: bread
+  15: broccoli
+  16: butter
+  17: cabbage
+  18: cake
+  19: cake roll
+  20: candy
+  21: carrot
+  22: cashew
+  23: cauliflower
+  24: celery
+  25: cheese
+  26: cherry
+  27: chicken
+  28: chicken breast
+  29: chicken thigh
+  30: chicken wing
+  31: chili
+  32: chilli
+  33: chocolate
+  34: coconut
+  35: coffee
+  36: cookie
+  37: corn
+  38: cream
+  39: cucumber
+  40: dairy
+  41: dates
+  42: egg
+  43: eggplant
+  44: eggs
+  45: fennel
+  46: fish
+  47: flour
+  48: garlic
+  49: ginger
+  50: grape
+  51: grapefruit
+  52: green-salad
+  53: greenapple
+  54: guacamole
+  55: ham
+  56: hash brown
+  57: humus
+  58: jam
+  59: juice
+  60: ketchup
+  61: kiwi
+  62: leek
+  63: lemon
+  64: lettuce
+  65: lime
+  66: liquor
+  67: lobster tail
+  68: mango
+  69: marmelade
+  70: mayonaise
+  71: meatball
+  72: melon
+  73: milk
+  74: mint
+  75: mushroom
+  76: mustard
+  77: noodle
+  78: nuts
+  79: oil
+  80: olive
+  81: onion
+  82: orange
+  83: oysters
+  84: parsley
+  85: pawpaw
+  86: pea
+  87: peach
+  88: peanut
+  89: pear
+  90: pepper
+  91: pickles
+  92: pineapple
+  93: pomegrante
+  94: pork
+  95: pork belly
+  96: pot
+  97: potato
+  98: pudding
+  99: pumpkin
+  100: quark
+  101: raddish
+  102: radish
+  103: rib
+  104: rice
+  105: rice_ball
+  106: salad
+  107: salami
+  108: salt
+  109: sausage
+  110: shrimp
+  111: smoothie
+  112: sour cream
+  113: spinach
+  114: spring onion
+  115: strawberry
+  116: sugar
+  117: sweet potato
+  118: tangerine
+  119: tea
+  120: tempeh
+  121: tofu
+  122: tomato
+  123: tortillas
+  124: tuna
+  125: turkey
+  126: watermelon
+  127: yogurt
+  128: yogurt-occluded
