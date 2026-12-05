@@ -2,3 +2,6 @@ __pycache__/
 *.py[codz]
 *$py.class
 .DS_Store
+recipe/data/raw/
+recipe/data/processed/*.csv
+.vscode/settings.json

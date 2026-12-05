@@ -1,0 +1,168 @@
+# YOLO classes merged into one name
+class_merge:
+  "-": null
+  pot: null
+  dairy: null
+  eggs: egg
+  beans: bean
+  chilli: chili
+  raddish: radish
+  greenapple: apple
+  green-salad: salad
+  yogurt-occluded: yogurt
+
+# recipe wording -> YOLO class
+aliases:
+  mayonnaise: mayonaise
+  mayo: mayonaise
+  pomegranate: pomegrante
+  marmalade: marmelade
+  hummus: humus
+  papaya: pawpaw
+  green onion: spring onion
+  scallion: spring onion
+  yoghurt: yogurt
+  catsup: ketchup
+  prawn: shrimp
+  lobster: lobster tail
+  romaine: lettuce
+  cantaloupe: melon
+  honeydew: melon
+  gingerroot: ginger
+  sparerib: rib
+  steak: beef
+  sirloin: beef
+  brisket: beef
+  stew meat: beef
+  salad green: salad
+  mixed green: salad
+  spring mix: salad
+  preserve: jam
+  jelly: jam
+  chocolate chip: chocolate
+  jalapeno: chili
+  chile: chili
+  chili pepper: chili
+  jalapeno pepper: chili
+  serrano pepper: chili
+  habanero pepper: chili
+  hot pepper: chili
+  bell pepper: pepper
+  green pepper: pepper
+  red pepper: pepper
+  yellow pepper: pepper
+  orange pepper: pepper
+  sweet pepper: pepper
+  half and half: cream
+  ramen: noodle
+  udon: noodle
+  soba: noodle
+  egg noodle: noodle
+  rice noodle: noodle
+  lemon juice: lemon
+  lime juice: lime
+  peanut butter: peanut
+  coconut milk: coconut
+  coconut cream: coconut
+  celery rib: celery
+  candy corn: candy
+  olive oil: oil
+  salad oil: oil
+  cream cheese: cheese
+  cherry tomato: tomato
+  grape tomato: tomato
+  corn tortilla: tortillas
+  flour tortilla: tortillas
+  cake flour: flour
+  bread flour: flour
+  aubergine: eggplant
+  clementine: tangerine
+  mandarin: tangerine
+  bok choi: bok choy
+  parmesan: cheese
+  mozzarella: cheese
+  cheddar: cheese
+  feta: cheese
+  ricotta: cheese
+  provolone: cheese
+  gouda: cheese
+  brie: cheese
+  mascarpone: cheese
+  gruyere: cheese
+  velveeta: cheese
+  monterey jack: cheese
+  salmon: fish
+  tilapia: fish
+  halibut: fish
+  cod: fish
+  trout: fish
+  catfish: fish
+  haddock: fish
+  snapper: fish
+  swordfish: fish
+  flounder: fish
+  mackerel: fish
+  sardine: fish
+  anchovy: fish
+  walnut: nuts
+  pecan: nuts
+  almond: nuts
+  hazelnut: nuts
+  pistachio: nuts
+  macadamia: nuts
+  vodka: liquor
+  whiskey: liquor
+  whisky: liquor
+  bourbon: liquor
+  brandy: liquor
+  tequila: liquor
+  liqueur: liquor
+  cognac: liquor
+  rum: liquor
+  gin: liquor
+
+# phrases that contain a class word but are not that item
+blocked:
+  - black pepper
+  - white pepper
+  - cayenne pepper
+  - crushed red pepper
+  - ground red pepper
+  - red pepper flake
+  - lemon pepper
+  - chick pea
+  - irish cream
+  - ice cream
+  - marshmallow cream
+  - cream of tartar
+  - cream of
+  - yeast cake
+  - rice cake
+  - clam juice
+  - ground ginger
+  - garlic salt
+  - onion salt
+  - celery salt
+  - seasoned salt
+  - seasoning salt
+  - apple butter
+  - almond milk
+  - soy milk
+  - rice milk
+  - vanilla bean
+  - jelly bean
+  - coffee bean
+  - corn syrup
+  - corn starch
+  - chicken broth
+  - chicken stock
+  - chicken bouillon
+  - beef broth
+  - beef stock
+  - beef bouillon
+  - fish sauce
+  - oyster sauce
+  - rice vinegar
+  - rice wine
+  - pumpkin pie spice
+  - salad dressing
