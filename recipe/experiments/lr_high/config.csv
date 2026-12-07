@@ -1,0 +1,2 @@
+d_model,num_heads,num_encoder_layers,num_decoder_layers,dim_feedforward,dropout,initialization,src_vocab_size,tgt_vocab_size,src_pad_idx,tgt_pad_idx,max_src_length,max_tgt_length,lr,label_smoothing,warmup_steps,epochs,seed
+256,4,3,3,1024,0.1,default,118,12421,0,0,16,256,0.01,0.1,0,10,42
