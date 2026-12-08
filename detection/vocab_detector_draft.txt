@@ -1,0 +1,121 @@
+# Detector vocabulary (draft)
+# [prepared] = cooked food or drink
+apple
+apricot
+asparagus
+avocado
+bacon
+banana
+bean
+beef
+biscuit  [prepared]
+bitter melon
+blueberry
+bok choy
+bread
+broccoli
+butter
+cabbage
+cake  [prepared]
+cake roll  [prepared]
+candy  [prepared]
+carrot
+cashew
+cauliflower
+celery
+cheese
+cherry
+chicken
+chicken breast
+chicken thigh
+chicken wing
+chili
+chocolate
+coconut
+coffee  [prepared]
+cookie  [prepared]
+corn
+cream
+cucumber
+dates
+egg
+eggplant
+fennel
+fish
+flour
+garlic
+ginger
+grape
+grapefruit
+guacamole  [prepared]
+ham
+hash brown  [prepared]
+humus
+jam
+juice  [prepared]
+ketchup
+kiwi
+leek
+lemon
+lettuce
+lime
+liquor  [prepared]
+lobster tail
+mango
+marmelade
+mayonaise
+meatball  [prepared]
+melon
+milk
+mint
+mushroom
+mustard
+noodle
+nuts
+oil
+olive
+onion
+orange
+oysters
+parsley
+pawpaw
+pea
+peach
+peanut
+pear
+pepper
+pickles
+pineapple
+pomegrante
+pork
+pork belly
+potato
+pudding  [prepared]
+pumpkin
+quark
+radish
+rib
+rice
+rice_ball  [prepared]
+salad  [prepared]
+salami
+salt
+sausage
+shrimp
+smoothie  [prepared]
+sour cream
+spinach
+spring onion
+strawberry
+sugar
+sweet potato
+tangerine
+tea  [prepared]
+tempeh
+tofu
+tomato
+tortillas
+tuna
+turkey
+watermelon
+yogurt

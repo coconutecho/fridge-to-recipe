@@ -1,0 +1,7 @@
+timestamp,name,model,epochs,imgsz,batch,optimizer,lr0,aug,extra_train,mAP50,mAP50-95,precision,recall,minutes,save_dir
+,trainingrun_1,yolo26n.pt,20,640,16,AdamW,7.5e-05,baseline,,0.4765,0.3039,0.6543,0.4205,36.8,/content/project/runs/trainingrun_1
+2026-12-07 11:47,tune_lr001,yolo26n.pt,20,640,16,AdamW,0.001,baseline,,0.6223,0.4207,0.6361,0.6126,19.9,/content/drive/MyDrive/fridge_yolo/runs/tune_lr001
+2026-12-07 12:13,tune_s640,yolo26s.pt,20,640,16,AdamW,0.001,baseline,,0.6727,0.4647,0.7543,0.6028,26.1,/content/drive/MyDrive/fridge_yolo/runs/tune_s640
+2026-12-07 12:33,aug_rotation,yolo26n.pt,20,640,16,AdamW,0.001,rotation,,0.6122,0.401,0.7015,0.546,20.1,/content/drive/MyDrive/fridge_yolo/runs/aug_rotation
+2026-12-07 12:53,aug_occlusion,yolo26n.pt,20,640,16,AdamW,0.001,occlusion,,0.6292,0.4227,0.692,0.5791,20.0,/content/drive/MyDrive/fridge_yolo/runs/aug_occlusion
+2026-12-07 13:32,final,yolo26s.pt,30,640,16,AdamW,0.001,baseline,,0.6984,0.4887,0.7689,0.6366,39.0,/content/drive/MyDrive/fridge_yolo/runs/final

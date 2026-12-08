@@ -1,0 +1,2 @@
+tag,split,mAP50,mAP50-95,precision,recall
+selected,test,0.6593,0.4602,0.7649,0.6021
