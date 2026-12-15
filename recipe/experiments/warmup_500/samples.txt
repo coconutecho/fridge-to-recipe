@@ -1,0 +1,220 @@
+=== test #6311
+Ingredients: broccoli, chili, garlic, mushroom, onion, pork
+Greedy:
+  1. in a large skillet , brown meat , onion , garlic , and garlic
+  2. cook , stirring occasionally , until vegetables are tender
+  3. stir in tomatoes , tomatoes , tomatoes , and tomatoes
+  4. cook , uncovered , for 10 minutes
+  5. stir in beans , tomatoes , and tomatoes
+  6. cook , covered , for 10 minutes
+  7. stir in beans , and cook for 5 minutes
+  8. stir in beans and cook for 5 minutes
+  9. serve with rice
+Beam 5:
+  1. preheat oven to 350 degrees
+  2. in a large skillet , heat oil over medium heat
+  3. add onion and garlic
+  4. cook , stirring occasionally , until vegetables are tender , about 5 minutes
+  5. stir in tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and pepper
+  6. bring to a boil
+  7. reduce heat to low
+  8. cover and simmer for 30 minutes or until vegetables are tender
+Real recipe:
+  1. layer pork chops on bottom of slow cooker
+  2. mix remaining ingredients together
+  3. pour over top of pork chops
+  4. cook in slow cooker on medium heat for 8-10 hours
+  5. serve over rice or noodles
+
+=== test #6890
+Ingredients: chili, garlic, liquor, oil, salt, shrimp
+Greedy:
+  1. in a large skillet , heat oil over medium-high heat
+  2. add shrimp and cook until shrimp are pink
+  3. add shrimp , shrimp , shrimp , shrimp , and shrimp
+  4. cook until shrimp are pink
+  5. add shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , and shrimp
+  6. cook until shrimp are pink , about 3 minutes
+  7. add shrimp and shrimp
+  8. stir in shrimp and shrimp
+  9. cook until shrimp are pink
+  10. add shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , and shrimp
+  11. toss to coat
+  12. serve with shrimp
+Beam 5:
+  1. in a large skillet , heat the oil over medium-high heat
+  2. add the shrimp and garlic and cook until pink , about 3 minutes
+  3. add the shrimp and cook until pink , about 3 minutes
+  4. add the shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , and shrimp
+  5. cook until shrimp are pink , about 3 minutes
+  6. add the shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , and shrimp
+  7. cook until shrimp are pink , about 3 minutes
+  8. add shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , shrimp , and shrimp
+  9. toss to coat
+  10. thread shrimp , and serve
+Real recipe:
+  1. place shrimp in a medium bowl
+  2. add oil , salt , tequila , cayenne , garlic and chili sauce
+  3. cover and refrigerate 1-2 hours
+  4. prepare a hot grill
+  5. remove shrimp from marinade and thread onto long metal skewers
+  6. place on an oiled rack above <unk> coals and grill , basting frequently with marinade and turning once , until shrimp are pink and loosely curled , about 2-3 minutes per side
+
+=== test #663
+Ingredients: apricot, chicken breast, garlic, ginger, jam, marmelade, mustard, oil, onion, orange, pepper, salad
+Greedy:
+  1. in a large skillet , heat oil over medium heat
+  2. add chicken and cook until chicken is no longer pink
+  3. add chicken and cook until browned , about 5 minutes
+  4. add chicken , chicken , and garlic and cook until chicken is tender
+  5. add chicken and cook until chicken is tender , about 3 minutes
+  6. add chicken and cook until chicken is tender
+  7. stir in chicken broth , and cook until chicken is reduced to taste
+  8. serve over chicken
+Beam 5:
+  1. in a large skillet , heat oil over medium heat
+  2. add chicken and cook until chicken is no longer pink , about 5 minutes
+  3. add chicken and cook , stirring frequently , until chicken is no longer pink , about 5 minutes
+  4. add chicken and cook until chicken is no longer pink , about 3 minutes
+  5. add chicken and cook until chicken is no longer pink , about 5 minutes
+  6. remove from heat and set aside
+  7. in a large bowl , whisk together flour , mustard , salt and pepper
+  8. whisk in mustard , and mustard
+  9. pour over chicken and toss to coat
+  10. cover and refrigerate until ready to serve
+Real recipe:
+  1. place chicken on plate
+  2. season with salt and pepper
+  3. mix marmalade , jam , ginger , garlic and mustard in bowl
+  4. spoon 1 / 4 cup marmalade mixture over chicken and turn to coat
+  5. chill chicken and remaining marmalade mixture separately overnight
+  6. preheat broiler
+  7. arrange chicken on broiler pan
+  8. broil until chicken is cooked through , about 5 minutes per side
+  9. cool slightly
+  10. spread remaining marmalade mixture over chicken
+  11. cut chicken crosswise into thin strips
+  12. whisk oil , reserved liquid from peppers and vinegar in large bowl
+  13. season with salt and pepper
+  14. add salad greens , pepper strips and chicken
+  15. toss to coat
+  16. top salad with onions
+
+=== test #4242
+Ingredients: flour, milk, oil, salt, sour cream, sugar
+Greedy:
+  1. preheat oven to 350 degrees
+  2. in a large bowl , combine flour , baking powder , salt , and sugar
+  3. add to flour mixture and mix well
+  4. add to flour mixture and mix well
+  5. add to flour mixture and mix well
+  6. add to flour mixture and mix well
+  7. drop by teaspoonfuls onto ungreased cookie sheet
+  8. bake for 30 minutes or until golden brown
+  9. cool completely
+  10. cut into squares
+Beam 5:
+  1. preheat oven to 350 degrees
+  2. in a large mixing bowl , combine flour , baking powder , baking powder , baking powder , salt , and salt
+  3. add to flour mixture and mix well
+  4. pour into prepared pan
+  5. bake for 30 minutes or until golden brown
+Real recipe:
+  1. grease cookie sheet , and heat oven to 450f
+  2. in a medium mixing bowl , combine first 4 <unk>
+  3. mix very well
+  4. add milk , oil and sour cream
+  5. mix well
+  6. drop spoons of dough onto greased cookie sheet
+  7. bake at 450 for 10-15 minutes
+  8. serve warm
+
+=== test #8376
+Ingredients: cheese, nuts, sour cream
+Greedy:
+  1. preheat oven to 350 degrees
+  2. mix cream cheese , cream cheese , sour cream , sour cream , and cream cheese
+  3. spread on top
+  4. bake for 30 minutes or until cheese is melted
+  5. serve with crackers
+Beam 5:
+  1. preheat oven to 350 degrees
+  2. in a mixing bowl , mix cream cheese , cream cheese , sour cream cheese , sour cream , and sour cream
+  3. spread mixture evenly over crust
+  4. bake for 30 minutes or until golden brown
+Real recipe:
+  1. toast the pecans in a 325f
+  2. oven for 10 minutes , then let cool
+  3. bring shredded cheese to room temperature in a medium mixing bowl
+  4. add sour cream
+  5. beat with an electric mixer until combined and mixture is creamy
+  6. using a scant teaspoon for each , pipe or mound cheese mixture onto the flat side of half of the pecans
+  7. top with remaining pecans , flat side down
+  8. serves 10
+
+=== test #7961
+Ingredients: butter, chicken wing, lemon, parsley, pepper, salt
+Greedy:
+  1. preheat oven to 400f
+  2. in a large bowl , combine lemon juice , lemon juice , lemon juice , lemon juice , parsley , parsley , salt and pepper
+  3. stir to coat
+  4. place chicken breasts in a shallow baking dish
+  5. bake for 30 minutes
+  6. remove from oven and place chicken breasts in a single layer on top of the chicken
+  7. bake for 30 minutes or until chicken is tender
+  8. serve with lemon wedges
+Beam 5:
+  1. preheat oven to 400 degrees
+  2. in a large skillet , melt butter over medium heat
+  3. add lemon juice , lemon juice , lemon juice , salt and pepper
+  4. cook , stirring frequently , until chicken is tender , about 3 minutes
+  5. remove from heat
+  6. stir in lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , and parsley
+  7. spoon mixture over chicken
+  8. cover and bake for 30 minutes or until chicken is tender
+Real recipe:
+  1. preheat broiler
+  2. in a small saucepan over low heat , heat butter until melted
+  3. stir in parsley , lemon juice , rosemary and paprika
+  4. arrange wings in broiler pan , brush with some butter mixture , sprinkle lightly with salt and pepper
+  5. broil wings about 7-9 inches from the heat for 10 minutes
+  6. turn wings over
+  7. brush with remaining butter mixture and sprinkle with salt and pepper
+  8. broil 10 more minutes or until wings are tender
+
+=== test #6634
+Ingredients: cashew, celery, pea, spring onion
+Greedy:
+  1. combine all ingredients
+  2. chill for at least 1 hour
+Beam 5:
+  1. combine all ingredients in a large bowl
+  2. cover and refrigerate until ready to serve
+Real recipe:
+  1. toss together all ingredients
+  2. serve chilled or at room temperature
+
+=== test #4969
+Ingredients: butter, coffee, liquor
+Greedy:
+  1. melt butter in heavy saucepan over medium heat
+  2. add sugar and cook until sugar is dissolved
+  3. stir in coffee and cook until dissolved
+  4. stir in coffee and cook until thickened
+  5. stir in coffee and serve
+Beam 5:
+  1. melt the butter in a heavy saucepan over medium heat
+  2. add the butter and cook until the sugar is dissolved
+  3. stir in the coffee and cook until the sugar is dissolved , about 3 minutes
+  4. remove from heat and stir in the coffee granules , and serve immediately
+Real recipe:
+  1. place coffee and nutmeg in a blender or food processor fitted with a steel blade
+  2. with processor running , add flavorings
+  3. stop processor and scrape sides of container with a spatula
+  4. process 10 seconds longer
+  5. store in refrigerator
+  6. yields: mix for eight 6-ounce servings
+  7. to use:
+  8. place minimum of 1 tsp in a 1 cup measuring cup and add boiling water
+  9. stir and strain into a 6 oz cup
+
