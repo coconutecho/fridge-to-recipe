@@ -1,0 +1,1976 @@
+ingredients,n,n_known,greedy_seconds,greedy_coverage,greedy_repeats,greedy_steps,greedy_recipe,beam5_seconds,beam5_coverage,beam5_repeats,beam5_steps,beam5_recipe,beam5_dedup_seconds,beam5_dedup_coverage,beam5_dedup_repeats,beam5_dedup_steps,beam5_dedup_recipe
+"apple, beef, blueberry, bread, carrot, chicken, chicken breast, corn, egg, flour, milk, sugar",12,12,0.43,0.25,0,11,"1. preheat oven to 350 degrees
+2. in a large bowl , combine flour , sugar , salt , pepper , and sugar
+3. stir to combine
+4. pour into prepared baking dish
+5. bake for 30 minutes or until chicken is browned
+6. remove from oven and let stand for 5 minutes
+7. in a small bowl , combine flour , sugar , baking powder , and salt
+8. stir to combine
+9. pour over chicken
+10. bake for 30 minutes or until bubbly
+11. let stand 5 minutes before serving",1.36,0.167,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl , combine flour , sugar , baking powder and salt
+3. set aside
+4. in a small bowl , combine flour , baking powder , baking powder , baking powder , baking powder , salt and pepper
+5. pour mixture into prepared pan
+6. bake for 30 minutes or until toothpick inserted in center comes out clean",1.34,0.167,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl, combine flour, sugar, baking powder and salt
+3. set aside
+4. in a small bowl, combine flour, baking powder, baking powder, baking powder, baking powder, salt and pepper
+5. pour mixture into prepared pan
+6. bake for 30 minutes or until toothpick inserted in center comes out clean"
+"carrot, garlic, leek, onion, pepper, potato",6,6,0.28,0.333,5,9,"1. in a large pot , cook potatoes , carrots , carrots , carrots , carrots , and carrots
+2. cook , covered , for 5 minutes
+3. add carrots , carrots , and carrots
+4. cook , covered , for 5 minutes
+5. stir in carrots , carrots , carrots , and parsley
+6. cook , covered , for 5 minutes
+7. stir in carrots , and cook for 5 minutes
+8. stir in carrots , carrots , and parsley
+9. serve with mashed potatoes",2.57,0.5,2,7,"1. in a large pot , heat the oil over medium heat
+2. add the onion , celery , carrots , carrots , and celery
+3. cook until vegetables are tender , about 5 minutes
+4. add the potatoes , carrots , carrots , carrots , and carrots
+5. bring to a boil
+6. reduce heat to low
+7. cover and simmer for 30 minutes or until potatoes are tender",2.6,0.5,0,7,"1. in a large pot, heat the oil over medium heat
+2. add the onion, celery, carrots, and celery
+3. cook until vegetables are tender, about 5 minutes
+4. add the potatoes, carrots, and carrots
+5. bring to a boil
+6. reduce heat to low
+7. cover and simmer for 30 minutes or until potatoes are tender"
+spinach,1,1,1.34,1.0,29,13,"1. heat oil in a large skillet over medium heat
+2. add spinach and cook until spinach is wilted , about 5 minutes
+3. add spinach and spinach and spinach and cook until spinach is wilted
+4. add spinach and spinach and spinach and spinach and spinach
+5. cook until spinach is wilted , about 3 minutes
+6. add spinach and spinach and spinach leaves and spinach
+7. spinach spinach and spinach spinach spinach spinach and spinach
+8. spinach spinach in spinach and spinach spinach
+9. spinach spinach spinach spinach and spinach spinach
+10. spinach spinach spinach spinach spinach spinach spinach in spinach spinach
+11. spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach and spinach
+12. spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach spinach in spinach
+13. spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach ,",7.39,1.0,61,2,"1. cook spinach according to package directions
+2. drain spinach spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach , spinach ,",6.77,1.0,0,2,"1. cook spinach according to package directions
+2. drain spinach,"
+egg,1,1,0.39,1.0,0,12,"1. preheat oven to 350 degrees
+2. in a large bowl , beat eggs , milk , eggs , egg , salt , and pepper
+3. add to egg mixture and mix well
+4. pour into a greased 9 x 13 pan
+5. bake for 30 minutes or until golden brown
+6. remove from oven and cool completely
+7. cut into wedges
+8. cut into squares into wedges
+9. place on baking sheet
+10. bake for 30 minutes or until golden brown
+11. remove from oven and cool completely
+12. cut into squares",2.0,1.0,0,6,"1. preheat oven to 350 degrees f
+2. in a large mixing bowl , beat eggs , milk , eggs , salt and pepper
+3. beat egg whites until stiff peaks form
+4. fold in egg whites
+5. pour egg mixture into prepared pan
+6. bake at 350 degrees for 30 minutes or until toothpick inserted in center comes out clean",2.03,1.0,0,6,"1. preheat oven to 350 degrees f
+2. in a large mixing bowl, beat eggs, milk, eggs, salt and pepper
+3. beat egg whites until stiff peaks form
+4. fold in egg whites
+5. pour egg mixture into prepared pan
+6. bake at 350 degrees for 30 minutes or until toothpick inserted in center comes out clean"
+"avocado, carrot, cucumber, lemon, onion, pepper, tomato",7,7,0.03,0.0,0,3,"1. combine all ingredients
+2. chill
+3. serve with lettuce leaves",0.75,0.0,0,2,"1. in a large bowl , combine all ingredients
+2. cover and refrigerate until ready to serve",0.76,0.0,0,2,"1. in a large bowl, combine all ingredients
+2. cover and refrigerate until ready to serve"
+"bread, butter, carrot, chicken, chicken breast, egg, flour, mushroom, potato, shrimp, sweet potato, tomato",12,12,0.24,0.25,0,10,"1. in a large pot , melt butter over medium heat
+2. add onion and celery and cook until tender
+3. add chicken broth and cook until tender
+4. stir in flour , salt and pepper
+5. cook until thickened
+6. stir in chicken broth and cook until thickened
+7. stir in chicken broth and cook until thickened
+8. stir in chicken broth and parsley
+9. cook until heated through
+10. serve with rice",6.99,0.333,1,26,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add flour , salt and pepper
+4. cook , stirring constantly , until chicken is no longer pink , about 5 minutes
+5. remove from heat and set aside
+6. in a large bowl , combine flour , baking powder , salt and pepper
+7. stir in chicken broth , mushrooms , mushrooms , mushrooms , and pepper
+8. bring to a boil
+9. reduce heat to low and simmer for 30 minutes or until vegetables are tender
+10. reduce heat to low and simmer , stirring occasionally , until vegetables are tender , about 5 minutes
+11. remove from heat and stir in chicken broth
+12. stir in chicken broth
+13. bring to a boil
+14. reduce heat and simmer for 5 minutes or until thickened
+15. remove from heat and set aside
+16. in a small saucepan , melt butter in a large skillet over medium-high heat
+17. stir in flour mixture
+18. cook , stirring constantly , stirring constantly until thickened , about 5 minutes
+19. remove from heat and stir in flour
+20. stir in a small bowl , stirring constantly until thickened , about 5 minutes
+21. gradually whisk in milk , 1 / 4 cup milk
+22. stir in milk , stirring constantly until thickened
+23. spoon into prepared baking dish
+24. spoon sauce over chicken mixture
+25. sprinkle with cheese mixture
+26. bake at 350 degrees for 30 minutes or until",6.91,0.333,0,26,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add flour, salt and pepper
+4. cook, stirring constantly, until chicken is no longer pink, about 5 minutes
+5. remove from heat and set aside
+6. in a large bowl, combine flour, baking powder, salt and pepper
+7. stir in chicken broth, mushrooms, and pepper
+8. bring to a boil
+9. reduce heat to low and simmer for 30 minutes or until vegetables are tender
+10. reduce heat to low and simmer, stirring occasionally, until vegetables are tender, about 5 minutes
+11. remove from heat and stir in chicken broth
+12. stir in chicken broth
+13. bring to a boil
+14. reduce heat and simmer for 5 minutes or until thickened
+15. remove from heat and set aside
+16. in a small saucepan, melt butter in a large skillet over medium-high heat
+17. stir in flour mixture
+18. cook, stirring constantly, stirring constantly until thickened, about 5 minutes
+19. remove from heat and stir in flour
+20. stir in a small bowl, stirring constantly until thickened, about 5 minutes
+21. gradually whisk in milk, 1 / 4 cup milk
+22. stir in milk, stirring constantly until thickened
+23. spoon into prepared baking dish
+24. spoon sauce over chicken mixture
+25. sprinkle with cheese mixture
+26. bake at 350 degrees for 30 minutes or until"
+potato,1,1,0.18,1.0,6,5,"1. preheat oven to 350 degrees
+2. in a large bowl , combine potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , and potatoes
+3. cover and bake for 30 minutes
+4. uncover and bake for 30 minutes or until potatoes are tender
+5. serve with mashed potatoes",3.39,1.0,27,3,"1. preheat oven to 350 degrees
+2. in a large bowl , combine potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , potatoes , and potatoes
+3. cover and bake at 350 degrees for 30 minutes",3.29,1.0,0,3,"1. preheat oven to 350 degrees
+2. in a large bowl, combine potatoes, and potatoes
+3. cover and bake at 350 degrees for 30 minutes"
+"apple, banana, orange, pineapple",4,4,0.05,0.0,0,3,"1. combine all ingredients
+2. pour into a greased and floured dish
+3. bake at 350 for 1 hour",0.58,0.5,0,3,"1. in a small bowl , combine the apple juice , orange juice , orange juice , orange juice , orange juice , and orange juice
+2. stir to combine
+3. cover and refrigerate until ready to serve",0.6,0.5,0,3,"1. in a small bowl, combine the apple juice, orange juice, orange juice, orange juice, orange juice, and orange juice
+2. stir to combine
+3. cover and refrigerate until ready to serve"
+pea,1,1,0.18,1.0,4,6,"1. in a large pot , cook noodles according to package directions
+2. drain and set aside
+3. in a large bowl , combine the peas , peas , peas , peas , peas , peas , peas , peas , and peas
+4. stir well
+5. pour into a greased casserole dish
+6. bake at 350 degrees for 30 minutes",1.3,1.0,9,5,"1. cook rice according to package directions
+2. add peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , peas , and peas
+3. bring to a boil
+4. reduce heat to low
+5. cover and simmer , covered , for 30 minutes or until peas are tender",1.34,1.0,0,5,"1. cook rice according to package directions
+2. add peas, and peas
+3. bring to a boil
+4. reduce heat to low
+5. cover and simmer, covered, for 30 minutes or until peas are tender"
+"garlic, potato",2,2,0.29,1.0,3,9,"1. in a large pot , heat oil over medium heat
+2. add potatoes , garlic , garlic , and garlic
+3. cook until potatoes are tender
+4. add potatoes , garlic , and cook until potatoes are tender
+5. add potatoes , potatoes , potatoes , and garlic
+6. cook until potatoes are tender , about 5 minutes
+7. add potatoes , potatoes , garlic , salt , and pepper
+8. cook , covered , for 10 minutes , or until potatoes are tender
+9. serve with mashed potatoes",0.84,1.0,0,4,"1. preheat oven to 450 degrees
+2. in a large bowl , combine potatoes , garlic , potatoes , garlic , salt , pepper , garlic , and garlic powder
+3. stir to combine
+4. cover and refrigerate for at least 30 minutes , or until ready to serve",0.88,1.0,0,4,"1. preheat oven to 450 degrees
+2. in a large bowl, combine potatoes, garlic, potatoes, garlic, salt, pepper, garlic, and garlic powder
+3. stir to combine
+4. cover and refrigerate for at least 30 minutes, or until ready to serve"
+"apple, blueberry, butter, carrot, cheese, chicken, corn, lime, onion, shrimp, strawberry, tomato",12,12,0.18,0.25,0,8,"1. in a large skillet , saute onion and celery until tender
+2. stir in flour , salt and pepper
+3. cook until mixture is dissolved
+4. stir in chicken broth , and cook until thickened
+5. stir in chicken broth , and cook until thickened
+6. stir in cheese , and cheese
+7. cook until heated through
+8. serve with tortilla chips",1.77,0.333,2,6,"1. melt the butter in a large skillet over medium heat
+2. add the onion , celery , celery , celery , celery , celery , and celery
+3. cook , stirring , until the vegetables are tender , about 3 minutes
+4. stir in the chicken broth , and cook until the shrimp are tender , about 5 minutes
+5. stir in the lemon juice and cook until the sauce thickens , about 5 minutes
+6. stir in the remaining ingredients and serve",1.81,0.333,0,6,"1. melt the butter in a large skillet over medium heat
+2. add the onion, celery, and celery
+3. cook, stirring, until the vegetables are tender, about 3 minutes
+4. stir in the chicken broth, and cook until the shrimp are tender, about 5 minutes
+5. stir in the lemon juice and cook until the sauce thickens, about 5 minutes
+6. stir in the remaining ingredients and serve"
+"apple, beef, bread, carrot, chicken, corn, egg, flour, milk, sugar",10,10,0.36,0.3,0,10,"1. in a large bowl , combine the flour , sugar , salt , pepper , and pepper
+2. stir in the bread crumbs
+3. pour into a greased 13 x 9 x 13 baking dish
+4. bake at 350 for 30 minutes or until golden brown
+5. remove from oven and set aside
+6. in a small bowl , combine the flour , sugar , salt , pepper , and sugar
+7. stir in the bread crumbs
+8. pour over the meat mixture
+9. bake at 350 for 30 minutes or until meat is golden brown
+10. let stand for 10 minutes before serving",1.57,0.3,0,8,"1. preheat oven to 350 degrees
+2. in a large bowl , combine flour , sugar , salt and pepper
+3. set aside
+4. in a large mixing bowl , combine flour , sugar , baking powder , salt and pepper
+5. in a large bowl , mix together flour , baking powder , baking powder , and milk
+6. stir to combine
+7. pour mixture into prepared baking dish
+8. bake at 350 for 30 minutes or until golden brown",1.54,0.3,0,8,"1. preheat oven to 350 degrees
+2. in a large bowl, combine flour, sugar, salt and pepper
+3. set aside
+4. in a large mixing bowl, combine flour, sugar, baking powder, salt and pepper
+5. in a large bowl, mix together flour, baking powder, baking powder, and milk
+6. stir to combine
+7. pour mixture into prepared baking dish
+8. bake at 350 for 30 minutes or until golden brown"
+"bean, broccoli, garlic, mushroom, noodle, sugar",6,6,1.37,0.167,5,27,"1. cook noodles according to package directions
+2. drain
+3. in a large skillet , heat oil over medium-high heat
+4. add chicken broth and cook until noodles are tender
+5. stir in peas , peas , peas , peas , peas , peas , and peas
+6. cook until noodles are tender , about 5 minutes
+7. stir in peas and peas
+8. cook noodles noodles , peas , and peas
+9. stir in peas
+10. cook noodles according to package directions
+11. stir in peas
+12. cook noodles noodles , noodles , noodles , noodles , noodles , and noodles
+13. stir to noodles
+14. cover and cook noodles noodles noodles
+15. noodles noodles noodles noodles
+16. stir noodles in noodles
+17. cover and cook noodles according to noodles
+18. noodles
+19. noodles noodles
+20. noodles noodles noodles noodles
+21. noodles noodles noodles noodles noodles noodles noodles
+22. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+23. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+24. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+25. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles in noodles noodles
+26. noodles noodles noodles
+27. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles",1.85,0.333,1,7,"1. cook noodles according to package directions
+2. in a large skillet , heat oil over medium-high heat
+3. add onion and garlic
+4. cook noodles according to package directions
+5. stir in peas , peas , peas and peas
+6. cook noodles according to package directions
+7. cook noodles according to package directions",1.86,0.333,0,6,"1. cook noodles according to package directions
+2. in a large skillet, heat oil over medium-high heat
+3. add onion and garlic
+4. cook noodles according to package directions
+5. stir in peas and peas
+6. cook noodles according to package directions"
+"apple, banana, carrot, cheese, chicken, flour, milk, potato, strawberry, sugar, sweet potato, tomato",12,12,0.18,0.333,1,8,"1. in a large pot , cook potatoes , carrots , carrots , carrots , and celery until tender
+2. stir in flour , salt and pepper
+3. cook until thickened
+4. stir in flour
+5. cook until thickened
+6. stir in cheese , and cook until thickened
+7. stir in cheese and cook until cheese is melted
+8. serve with crackers",1.27,0.25,0,8,"1. preheat oven to 350 degrees f
+2. in a large bowl , combine flour , baking powder , baking powder , salt and pepper
+3. in a large bowl , combine flour , baking powder , baking powder , salt and pepper
+4. mix well
+5. pour into prepared baking dish
+6. bake for 30 minutes or until potatoes are tender
+7. sprinkle with cheese
+8. bake for 30 minutes or until potatoes are tender",1.3,0.25,0,7,"1. preheat oven to 350 degrees f
+2. in a large bowl, combine flour, baking powder, baking powder, salt and pepper
+3. mix well
+4. pour into prepared baking dish
+5. bake for 30 minutes or until potatoes are tender
+6. sprinkle with cheese
+7. bake for 30 minutes or until potatoes are tender"
+"blueberry, butter, carrot, cheese, chicken, corn, cream, lime, onion, potato, shrimp, strawberry, sugar, sweet potato",14,14,0.22,0.214,0,8,"1. in a large saucepan , melt butter over medium heat
+2. add onion and celery and cook until tender
+3. stir in flour , salt and pepper
+4. cook until thickened
+5. stir in chicken broth , and cook until chicken is tender
+6. stir in chicken broth , and cook until heated through
+7. stir in chicken broth , and cook until heated through
+8. serve with rice",2.26,0.429,4,10,"1. preheat oven to 350 degrees
+2. in a large saucepan , melt butter over medium heat
+3. add onion , celery , celery , celery , and celery
+4. cook until vegetables are tender , about 5 minutes
+5. stir in chicken broth , broth , sugar , salt and pepper
+6. bring to a boil
+7. reduce heat to low and simmer , uncovered , for 20 minutes or until vegetables are tender
+8. remove from heat and stir in cream cheese
+9. pour over chicken
+10. bake uncovered , uncovered , uncovered , uncovered , at 350 for 30 minutes or until heated through",2.13,0.429,0,10,"1. preheat oven to 350 degrees
+2. in a large saucepan, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook until vegetables are tender, about 5 minutes
+5. stir in chicken broth, sugar, salt and pepper
+6. bring to a boil
+7. reduce heat to low and simmer, uncovered, for 20 minutes or until vegetables are tender
+8. remove from heat and stir in cream cheese
+9. pour over chicken
+10. bake uncovered, at 350 for 30 minutes or until heated through"
+eggplant,1,1,0.19,1.0,5,7,"1. heat oil in a large skillet over medium heat
+2. add onion and cook until tender
+3. add tomatoes , tomatoes , salt , and pepper
+4. cook until eggplant is tender
+5. stir in tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and oregano
+6. cook until heated through , about 5 minutes
+7. serve with rice",1.48,0.0,5,9,"1. heat the oil in a large skillet over medium heat
+2. add the tomatoes and cook for 5 minutes
+3. add the tomatoes , tomatoes , tomatoes , tomatoes , salt , and pepper
+4. cook , stirring , until the rice is tender , about 5 minutes
+5. stir in the tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. cover and simmer for 15 minutes or until rice is tender
+9. serve hot",1.59,0.0,0,9,"1. heat the oil in a large skillet over medium heat
+2. add the tomatoes and cook for 5 minutes
+3. add the tomatoes, salt, and pepper
+4. cook, stirring, until the rice is tender, about 5 minutes
+5. stir in the tomatoes, salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. cover and simmer for 15 minutes or until rice is tender
+9. serve hot"
+"chili, pork belly",2,2,0.06,0.0,0,3,"1. combine all ingredients except the ingredients
+2. cover and refrigerate for at least 1 hour
+3. serve with tortilla chips",0.24,0.0,0,2,"1. combine all ingredients and mix well
+2. serve with tortilla chips",0.23,0.0,0,2,"1. combine all ingredients and mix well
+2. serve with tortilla chips"
+"banana, beef, blueberry, butter, cheese, chicken, mushroom, onion, shrimp, strawberry, tomato",11,11,0.19,0.273,0,9,"1. in a large skillet , melt butter over medium heat
+2. add onion and celery
+3. cook until tender
+4. stir in flour , salt and pepper
+5. cook until thickened
+6. stir in cheese , and cook until melted
+7. stir in cheese and cook until melted
+8. stir in cheese and cook until melted
+9. serve with crackers",2.23,0.455,1,9,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , celery , and mushrooms
+4. cook until meat is no longer pink , about 3 minutes
+5. remove from heat and set aside
+6. in a large skillet , melt butter over medium heat
+7. stir in flour and cook , stirring constantly , stirring constantly , stirring constantly , until thickened , about 3 minutes
+8. stir in cheese and cook until cheese is melted and bubbly
+9. stir in tomato sauce and cook until cheese is melted and cheese is melted",2.3,0.455,0,9,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and mushrooms
+4. cook until meat is no longer pink, about 3 minutes
+5. remove from heat and set aside
+6. in a large skillet, melt butter over medium heat
+7. stir in flour and cook, stirring constantly, stirring constantly, stirring constantly, until thickened, about 3 minutes
+8. stir in cheese and cook until cheese is melted and bubbly
+9. stir in tomato sauce and cook until cheese is melted and cheese is melted"
+"bean, beef, carrot, chicken, corn, milk, potato, shrimp, strawberry",9,9,0.39,0.222,3,16,"1. in a large pot , cook chicken , carrots , celery , celery , celery , celery , and celery
+2. bring to a boil
+3. reduce heat to low
+4. simmer for 30 minutes
+5. stir in chicken broth , broth , and water
+6. bring to a boil
+7. reduce heat and simmer for 5 minutes
+8. stir in chicken broth , and peas
+9. simmer for 5 minutes
+10. stir in chicken and peas
+11. bring to a boil
+12. reduce heat to low
+13. simmer for 5 minutes
+14. stir in chicken and peas
+15. simmer for 5 minutes
+16. serve with rice",1.89,0.111,2,8,"1. in a large pot , heat the oil over medium heat
+2. add the onion , celery , celery , celery , and celery
+3. cook until the vegetables are tender , about 5 minutes
+4. stir in the chicken broth , broth , salt and pepper
+5. bring to a boil
+6. reduce heat to low
+7. simmer , uncovered , for 30 minutes or until vegetables are tender
+8. serve over rice",1.9,0.111,0,8,"1. in a large pot, heat the oil over medium heat
+2. add the onion, celery, and celery
+3. cook until the vegetables are tender, about 5 minutes
+4. stir in the chicken broth, salt and pepper
+5. bring to a boil
+6. reduce heat to low
+7. simmer, uncovered, for 30 minutes or until vegetables are tender
+8. serve over rice"
+"chicken wing, yogurt",2,2,0.06,0.0,0,3,"1. combine all ingredients
+2. cover and refrigerate for at least 30 hours
+3. serve with chicken or chicken or chicken",0.96,0.0,0,5,"1. preheat oven to 400 degrees
+2. in a large bowl , combine chicken , milk , salt , pepper , and pepper
+3. stir to combine
+4. pour mixture over chicken
+5. cover and refrigerate for at least 1 hour",0.96,0.0,0,5,"1. preheat oven to 400 degrees
+2. in a large bowl, combine chicken, milk, salt, pepper, and pepper
+3. stir to combine
+4. pour mixture over chicken
+5. cover and refrigerate for at least 1 hour"
+"beef, blueberry, butter, cheese, chicken, mushroom, onion, spinach, sweet potato, tomato",10,10,0.15,0.4,1,6,"1. in a large skillet , brown beef , onion , celery , and garlic
+2. cook until meat is no longer pink
+3. add chicken broth , and cook until meat is tender
+4. stir in cheese , cheese , and cheese
+5. cook until cheese is melted
+6. serve with crackers",2.31,0.4,4,12,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion and garlic
+4. cook , stirring occasionally , until meat is no longer pink , about 5 minutes
+5. remove from heat and set aside
+6. in a large skillet , saute onion , celery , mushrooms , mushrooms , mushrooms , mushrooms , mushrooms , and mushrooms
+7. cook , stirring occasionally , until vegetables are tender , about 5 minutes
+8. remove from heat
+9. stir in cheese
+10. spoon into prepared baking dish
+11. sprinkle with parmesan cheese
+12. bake uncovered , uncovered , uncovered , uncovered , uncovered , for 30 minutes or until cheese is melted",2.36,0.4,0,12,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion and garlic
+4. cook, stirring occasionally, until meat is no longer pink, about 5 minutes
+5. remove from heat and set aside
+6. in a large skillet, saute onion, celery, mushrooms, and mushrooms
+7. cook, stirring occasionally, until vegetables are tender, about 5 minutes
+8. remove from heat
+9. stir in cheese
+10. spoon into prepared baking dish
+11. sprinkle with parmesan cheese
+12. bake uncovered, for 30 minutes or until cheese is melted"
+"apple, banana, bean, beef, butter, carrot, cheese, chicken, corn, cream, flour, ham, lime, milk, mushroom, onion, potato, spinach, strawberry, sugar, sweet potato, tomato",22,22,0.2,0.182,1,7,"1. in a large skillet , brown beef , onion , celery , celery , and celery
+2. cook until meat is tender
+3. stir in flour , salt , pepper , and cook until thickened
+4. stir in flour , and cook until thickened
+5. stir in cheese and cook until melted
+6. stir in cheese , and cook until melted
+7. serve with crackers",3.39,0.182,0,17,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , and celery
+4. cook until meat is no longer pink
+5. stir in flour , salt and pepper
+6. bring to a boil
+7. reduce heat to low and simmer for 10 minutes or until meat is tender
+8. remove from heat and set aside
+9. melt butter in a large skillet over medium-high heat
+10. stir in flour
+11. cook , stirring constantly , stirring constantly , stirring constantly , until thickened , about 5 minutes
+12. remove from heat and stir in broth
+13. stir in flour , and cook until thickened , stirring constantly , stirring constantly
+14. remove from heat
+15. stir in sour cream
+16. spoon mixture into prepared casserole dish
+17. bake at 350 for 30 minutes or until bubbly",3.63,0.182,0,17,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook until meat is no longer pink
+5. stir in flour, salt and pepper
+6. bring to a boil
+7. reduce heat to low and simmer for 10 minutes or until meat is tender
+8. remove from heat and set aside
+9. melt butter in a large skillet over medium-high heat
+10. stir in flour
+11. cook, stirring constantly, stirring constantly, stirring constantly, until thickened, about 5 minutes
+12. remove from heat and stir in broth
+13. stir in flour, and cook until thickened, stirring constantly, stirring constantly
+14. remove from heat
+15. stir in sour cream
+16. spoon mixture into prepared casserole dish
+17. bake at 350 for 30 minutes or until bubbly"
+yogurt,1,1,0.04,1.0,0,3,"1. combine all ingredients
+2. chill for at least 1 hour
+3. serve with yogurt",0.18,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth",0.18,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth"
+cashew,1,1,0.13,0.0,2,5,"1. in a large bowl , combine the rice , oil , oil , and salt
+2. stir in the nuts , nuts , and coconut milk
+3. pour over the rice and toss to coat
+4. refrigerate for at least 30 minutes
+5. serve with crackers",0.6,0.0,0,5,"1. preheat oven to 350 degrees
+2. in a large bowl , combine all ingredients
+3. mix well
+4. pour into a greased baking dish
+5. bake for 30 minutes or until golden brown",0.59,0.0,0,5,"1. preheat oven to 350 degrees
+2. in a large bowl, combine all ingredients
+3. mix well
+4. pour into a greased baking dish
+5. bake for 30 minutes or until golden brown"
+cream,1,1,0.47,1.0,0,10,"1. in a heavy saucepan , melt the butter over medium heat
+2. add the cream and cook until the cream is reduced to soften
+3. stir in the cream and cream and cream
+4. cook until the cream is smooth
+5. add the cream and cream and cream and cream and cream
+6. stir until smooth
+7. pour into a greased and floured surface and floured surface
+8. bake at 350 degrees for 30 minutes
+9. let cool for 5 minutes
+10. serve with a dollop of cream",2.22,1.0,4,8,"1. melt the butter in a heavy saucepan over medium heat
+2. add the cream , cream , cream , cream and cream until smooth
+3. stir in the cream and bring to a boil
+4. reduce heat to low and simmer until the cream is reduced to a boil
+5. stir in the cream and bring to a boil
+6. reduce the heat to low and simmer , stirring occasionally , until the cream is thickened , about 3 minutes
+7. stir in the cream , cream , cream , cream and cream and cream until smooth
+8. pour the cream mixture into the cream mixture and garnish with a dollop of cream and serve",2.18,1.0,0,8,"1. melt the butter in a heavy saucepan over medium heat
+2. add the cream and cream until smooth
+3. stir in the cream and bring to a boil
+4. reduce heat to low and simmer until the cream is reduced to a boil
+5. stir in the cream and bring to a boil
+6. reduce the heat to low and simmer, stirring occasionally, until the cream is thickened, about 3 minutes
+7. stir in the cream and cream and cream until smooth
+8. pour the cream mixture into the cream mixture and garnish with a dollop of cream and serve"
+bacon,1,1,0.6,1.0,31,4,"1. preheat oven to 350 degrees
+2. in a large bowl , mix together bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon and bacon , bacon , bacon , and bacon and bacon
+3. cover and bake for 30 minutes
+4. serve with bacon",3.46,1.0,31,3,"1. preheat oven to 350 degrees
+2. in a large mixing bowl , mix together bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon , bacon and bacon , and bacon
+3. cover and bake for 30 minutes",3.79,1.0,0,3,"1. preheat oven to 350 degrees
+2. in a large mixing bowl, mix together bacon and bacon, and bacon
+3. cover and bake for 30 minutes"
+"apple, banana, bean, blueberry, carrot, cheese, chicken, ham, milk, mushroom, onion, shrimp, spinach",13,13,0.25,0.231,1,11,"1. in a large skillet , cook chicken and onion until tender
+2. stir in chicken broth , and cook until tender
+3. stir in chicken broth , and peas
+4. bring to a boil
+5. reduce heat to low
+6. cook and stir until thickened
+7. stir in spinach , and peas
+8. cook until thickened
+9. stir in spinach , peas , peas , peas , and peas
+10. cook until heated through
+11. serve with tortilla chips",0.55,0.0,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl , combine all ingredients and mix well
+3. pour into a greased casserole dish
+4. bake for 30 minutes or until golden brown",0.54,0.0,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl, combine all ingredients and mix well
+3. pour into a greased casserole dish
+4. bake for 30 minutes or until golden brown"
+avocado,1,1,0.03,0.0,0,3,"1. combine all ingredients
+2. chill
+3. serve with tortilla chips",1.35,0.0,0,3,"1. combine all ingredients
+2. chill
+3. serve with tortilla chips",1.36,0.0,0,3,"1. combine all ingredients
+2. chill
+3. serve with tortilla chips"
+"cauliflower, ginger, leek",3,3,0.26,0.0,0,10,"1. in a large pot , heat the oil and carrots
+2. cook the carrots for about 5 minutes
+3. add the carrots and carrots and cook for 5 minutes
+4. add the carrots and cook for 5 minutes
+5. add the carrots and cook for 5 minutes
+6. add the carrots and cook for 5 minutes
+7. add the carrots and cook for 5 minutes
+8. add the carrots and cook for 5 minutes
+9. add the carrots and cook for 5 minutes
+10. serve",1.45,0.0,7,5,"1. cook broccoli , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , and carrots in a large saucepan
+2. bring to a boil
+3. reduce heat to low
+4. cover and simmer for 30 minutes or until vegetables are tender
+5. stir in carrots , carrots , carrots , carrots , carrots , carrots , and carrots",1.42,0.0,0,5,"1. cook broccoli, carrots, and carrots in a large saucepan
+2. bring to a boil
+3. reduce heat to low
+4. cover and simmer for 30 minutes or until vegetables are tender
+5. stir in carrots, and carrots"
+pork,1,1,1.26,1.0,5,18,"1. preheat oven to 400f
+2. in a large skillet , brown pork chops , onion , garlic , and pepper
+3. cook pork chops in oil until meat is no longer pink
+4. remove pork chops from pork chops from pork chops
+5. place pork chops in a large bowl
+6. add pork chops , pork chops , pork , pork , pork , pork , pork , and pepper
+7. cover and cook on low for 1 hour
+8. remove pork chops from marinade and place pork chops in a large bowl
+9. place pork chops on grill
+10. cover pork chops with foil
+11. cover and cook on low for 5 hours
+12. remove pork chops
+13. place pork chops in a large skillet
+14. place pork chops in a large skillet and cook pork chops on grill , turning occasionally for about 10 minutes longer
+15. remove pork chops , and keep warm
+16. serve pork chops on a bed of pork chops with pork chops , pork chops , pork chops , pork chops , pork chops , pork , pork chops , pork chops , pork , pork chops , pork chops , pork chops , pork , pork chops , pork chops , and pepper , and pork chops
+17. cover and cook on low heat for 5 minutes longer or until meat thermometer reads 160 pork chops are tender , basting occasionally
+18. serve pork chops with pork chops , pork chops , pork chops , pork chops",4.49,1.0,3,8,"1. in a large skillet , heat oil over medium heat
+2. add pork chops , pork chops , pork , pork chops , pork chops , pork chops , pork chops , pork chops , and pork chops
+3. cover and cook on low for 4 hours or until meat is no longer pink
+4. remove pork chops from pork chops
+5. place pork chops in a large bowl
+6. place pork chops , pork chops , pork chops , pork , pork , pork , pork , pork chops , and pork chops in a large bowl
+7. cover and refrigerate for at least 1 hour
+8. serve over pork chops",4.69,1.0,0,8,"1. in a large skillet, heat oil over medium heat
+2. add pork chops, pork chops, pork chops, pork chops, pork chops, pork chops, pork chops, and pork chops
+3. cover and cook on low for 4 hours or until meat is no longer pink
+4. remove pork chops from pork chops
+5. place pork chops in a large bowl
+6. place pork chops, pork chops, pork chops, pork chops, and pork chops in a large bowl
+7. cover and refrigerate for at least 1 hour
+8. serve over pork chops"
+"egg, milk",2,2,0.92,1.0,3,10,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the eggs , milk , milk , salt , and pepper
+3. mix well
+4. pour into a greased 13 x 13 inch baking dish
+5. bake for 30 minutes or until golden brown
+6. remove from oven and let stand for 5 minutes
+7. in a small bowl , beat eggs , milk , milk , milk , milk , eggs , milk , and salt
+8. pour over the top of the batter
+9. bake for 30 minutes or until golden brown
+10. let stand for 10 minutes before serving",1.23,1.0,1,5,"1. preheat oven to 350 degrees f
+2. in a large bowl , beat eggs , milk , milk , eggs , milk , salt and pepper
+3. mix well
+4. pour into prepared baking dish
+5. bake for 30 minutes or until golden brown",1.08,1.0,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl, beat eggs, milk, eggs, milk, salt and pepper
+3. mix well
+4. pour into prepared baking dish
+5. bake for 30 minutes or until golden brown"
+bread,1,1,1.22,1.0,0,23,"1. preheat oven to 350 degrees
+2. cut bread bread into bread slices
+3. spread bread slices on bread
+4. spread bread slices on bread
+5. spread bread slices on bread
+6. spread bread slices on bread
+7. spread bread slices
+8. spread bread slices on bread slice bread
+9. spread bread slices
+10. spread bread slices on bread
+11. spread bread slices
+12. spread bread slices on bread slice
+13. spread bread slice bread slice bread slice bread slice bread slice bread
+14. spread bread slice bread slice bread slice bread slice bread slice
+15. top with bread slice
+16. spread bread slice bread slice bread slice bread slice bread slice
+17. spread bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice
+18. cut bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread
+19. cut bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread
+20. cut bread slice bread slice bread slice bread slice bread
+21. cut bread slice bread slice bread slice bread slice bread
+22. slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread
+23. cut bread slice bread slice bread slice bread slice bread slice bread",6.13,1.0,0,6,"1. preheat oven to 350 degrees
+2. toast bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread slices , bread bread slices , bread slices , bread bread bread slices , bread slices , bread slices , bread bread slices , bread slices , bread slices , bread slices , bread bread bread slices , bread slices , bread bread bread bread bread bread bread bread bread slices , and bread bread slice
+3. spread bread slices on bread slice of bread slice bread slice bread slice bread bread slice bread slice bread slice bread slice bread bread slice
+4. spread bread slice bread slice bread slice bread slices on bread bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread bread slice bread slice bread slice bread slice bread slice bread slice bread slice
+5. cut bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread
+6. cut bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice",6.24,1.0,0,6,"1. preheat oven to 350 degrees
+2. toast bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, bread slices, and bread slice
+3. spread bread slices on bread slice of bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice
+4. spread bread slice bread slice bread slice bread slices on bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice
+5. cut bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread
+6. cut bread slice bread slice bread slice bread slice bread slice bread slice bread slice bread slice"
+"garlic, onion",2,2,0.4,1.0,6,9,"1. in a large pot , saute onion , garlic , garlic , garlic , and garlic until onion is translucent
+2. add garlic , salt , pepper , and cook for 5 minutes
+3. add tomatoes , garlic , and cook until vegetables are tender
+4. add tomatoes , tomatoes , and cook for 5 minutes
+5. stir in tomatoes , tomatoes , tomatoes , and cook until vegetables are tender
+6. stir in tomatoes , tomatoes , tomatoes , tomatoes , and salt and pepper
+7. simmer for 30 minutes
+8. stir in tomatoes , tomatoes , and cook for 5 minutes
+9. serve with tortilla chips",2.68,1.0,0,8,"1. saute onion , garlic and garlic in olive oil until onion is translucent
+2. add tomatoes , garlic , salt , pepper , garlic , and pepper
+3. bring to a boil
+4. reduce heat to low and simmer for 30 minutes
+5. stir in tomatoes and cook for 5 minutes , stirring occasionally , until vegetables are tender , about 5 minutes
+6. stir in tomatoes , tomato paste , salt and pepper
+7. bring to a boil
+8. reduce heat to low and simmer , uncovered , for 30 minutes or until vegetables are tender",2.58,1.0,0,8,"1. saute onion, garlic and garlic in olive oil until onion is translucent
+2. add tomatoes, garlic, salt, pepper, garlic, and pepper
+3. bring to a boil
+4. reduce heat to low and simmer for 30 minutes
+5. stir in tomatoes and cook for 5 minutes, stirring occasionally, until vegetables are tender, about 5 minutes
+6. stir in tomatoes, tomato paste, salt and pepper
+7. bring to a boil
+8. reduce heat to low and simmer, uncovered, for 30 minutes or until vegetables are tender"
+"apple, blueberry, butter, carrot, cheese, chicken, corn, lime, mushroom, onion, shrimp, spinach, strawberry",13,13,0.21,0.231,0,8,"1. in a large skillet , saute onion and celery until tender
+2. stir in flour , and cook until thickened
+3. stir in chicken broth , and cook until thickened
+4. stir in broth , and broth
+5. cook until thickened
+6. stir in chicken broth , and cook until thickened
+7. stir in chicken broth , and cook until thickened
+8. stir in spinach , and serve",3.3,0.385,4,13,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , celery , and celery
+4. cook , stirring frequently , until apples are tender , about 5 minutes
+5. stir in cream cheese , lemon juice , and worcestershire sauce
+6. bring to a boil
+7. reduce heat to low and simmer , stirring occasionally , until sauce thickens , about 5 minutes
+8. stir in chicken broth and bring to a boil
+9. reduce heat to low and simmer , uncovered , uncovered , uncovered , uncovered , for 30 minutes or until thickened
+10. remove from heat and let stand 5 minutes
+11. in a small bowl , whisk together cream cheese , sour cream , sour cream , cream cheese , cream cheese , and 1 / 4 cup of the cream cheese
+12. pour over chicken
+13. bake for 30 minutes or until bubbly",3.37,0.385,0,13,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook, stirring frequently, until apples are tender, about 5 minutes
+5. stir in cream cheese, lemon juice, and worcestershire sauce
+6. bring to a boil
+7. reduce heat to low and simmer, stirring occasionally, until sauce thickens, about 5 minutes
+8. stir in chicken broth and bring to a boil
+9. reduce heat to low and simmer, uncovered, for 30 minutes or until thickened
+10. remove from heat and let stand 5 minutes
+11. in a small bowl, whisk together cream cheese, sour cream, sour cream cheese, cream cheese, and 1 / 4 cup of the cream cheese
+12. pour over chicken
+13. bake for 30 minutes or until bubbly"
+lemon,1,1,0.56,1.0,0,4,"1. combine lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , and lemon juice
+2. chill
+3. chill at least 1 hour
+4. serve chilled",6.21,1.0,0,3,"1. combine lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon zest , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon zest , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , lemon juice , and lemon juice and lemon zest , lemon juice , lemon juice , lemon juice , and lemon juice , and lemon juice and lemon juice
+2. chill
+3. chill , and lemon juice ,",6.13,1.0,0,3,"1. combine lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon zest, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon zest, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, lemon juice, and lemon juice and lemon zest, lemon juice, lemon juice, lemon juice, and lemon juice, and lemon juice and lemon juice
+2. chill
+3. chill, and lemon juice,"
+"apple, blueberry, butter, cheese, chicken, corn, lime, onion, potato, shrimp, strawberry, tomato",12,12,0.16,0.333,0,9,"1. in a large skillet , melt butter over medium heat
+2. add onion and celery
+3. cook until tender
+4. stir in flour , salt and pepper
+5. cook until thickened
+6. stir in chicken broth , and cook until heated through
+7. stir in broth , and cheese
+8. cook until heated through
+9. serve with crackers",3.69,0.333,5,17,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , celery , and celery
+4. cook , stirring frequently , until vegetables are tender , about 5 minutes
+5. stir in flour , salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. reduce heat to low and simmer , stirring occasionally , until vegetables are tender , about 5 minutes
+9. remove from heat and set aside
+10. in a small saucepan , melt butter over medium heat
+11. stir in flour
+12. cook , stirring constantly , stirring constantly , stirring constantly , stirring constantly , until thickened , about 5 minutes
+13. remove from heat
+14. stir in chicken broth
+15. spoon sauce mixture into prepared baking dish
+16. sprinkle with cheese
+17. bake uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , at 350 degrees for 30 minutes or until chicken is bubbly",3.67,0.333,0,17,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook, stirring frequently, until vegetables are tender, about 5 minutes
+5. stir in flour, salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. reduce heat to low and simmer, stirring occasionally, until vegetables are tender, about 5 minutes
+9. remove from heat and set aside
+10. in a small saucepan, melt butter over medium heat
+11. stir in flour
+12. cook, stirring constantly, stirring constantly, stirring constantly, stirring constantly, until thickened, about 5 minutes
+13. remove from heat
+14. stir in chicken broth
+15. spoon sauce mixture into prepared baking dish
+16. sprinkle with cheese
+17. bake uncovered, at 350 degrees for 30 minutes or until chicken is bubbly"
+"chili, garlic, onion, potato",4,4,0.18,0.75,1,6,"1. in a large pot , cook potatoes , onion , garlic , and garlic until tender
+2. add potatoes , tomatoes , and salt
+3. cook until potatoes are tender , about 5 minutes
+4. stir in sour cream , and cook until potatoes are tender
+5. stir in tomatoes , tomatoes , and cook until heated through
+6. serve with sour cream",1.07,0.75,0,6,"1. brown ground beef , onion , garlic , and garlic in a large pot
+2. add potatoes and cook until tender , about 5 minutes
+3. stir in sour cream , salt and pepper
+4. bring to a boil
+5. reduce heat to low
+6. cover and simmer for 30 minutes or until potatoes are tender",1.06,0.75,0,6,"1. brown ground beef, onion, garlic, and garlic in a large pot
+2. add potatoes and cook until tender, about 5 minutes
+3. stir in sour cream, salt and pepper
+4. bring to a boil
+5. reduce heat to low
+6. cover and simmer for 30 minutes or until potatoes are tender"
+chicken wing,1,1,0.07,0.0,0,4,"1. mix all ingredients together
+2. pour into a greased casserole dish
+3. bake at 350 degrees for 30 minutes
+4. bake at 350 degrees for 30 minutes",1.17,0.0,0,8,"1. preheat oven to 400 degrees
+2. in a large bowl , combine chicken , mustard , garlic , salt , pepper , and pepper
+3. mix well
+4. pour mixture over chicken
+5. cover and refrigerate for at least 1 hour
+6. preheat oven to 400 degrees
+7. place chicken breasts on a baking sheet
+8. bake for 30 minutes or until chicken is browned",1.15,0.0,0,8,"1. preheat oven to 400 degrees
+2. in a large bowl, combine chicken, mustard, garlic, salt, pepper, and pepper
+3. mix well
+4. pour mixture over chicken
+5. cover and refrigerate for at least 1 hour
+6. preheat oven to 400 degrees
+7. place chicken breasts on a baking sheet
+8. bake for 30 minutes or until chicken is browned"
+"bean, beef, bread, cheese, chicken, chicken breast, chocolate, corn, cream, egg, strawberry",11,11,0.18,0.364,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl , combine cream cheese , cream cheese , cream cheese , and cream cheese
+3. add eggs , sour cream , and sour cream
+4. spread half of the mixture on top of the bread
+5. top with remaining bread crumbs
+6. bake for 30 minutes or until top is golden brown",1.07,0.364,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl , combine cream cheese , cream cheese , sour cream , sour cream , sour cream , sour cream , sour cream , eggs , and 1 / 2 cup sugar
+3. stir until well blended
+4. spread 1 / 2 of the bread crumbs on top of the cheese mixture
+5. bake for 30 minutes or until bubbly",1.08,0.364,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl, combine cream cheese, cream cheese, sour cream, sour cream, sour cream, sour cream, sour cream, eggs, and 1 / 2 cup sugar
+3. stir until well blended
+4. spread 1 / 2 of the bread crumbs on top of the cheese mixture
+5. bake for 30 minutes or until bubbly"
+"chili, garlic",2,2,0.08,0.5,0,3,"1. combine all ingredients except the ingredients except the jalapeno peppers , garlic , and mix well
+2. refrigerate for at least 1 hour
+3. serve with tortilla chips",0.22,0.0,0,2,"1. mix all ingredients together and refrigerate for at least 30 minutes
+2. serve with tortilla chips",0.22,0.0,0,2,"1. mix all ingredients together and refrigerate for at least 30 minutes
+2. serve with tortilla chips"
+"bread, butter, cheese, noodle",4,4,0.21,0.75,2,10,"1. preheat oven to 350 degrees
+2. butter a 9 x 13 baking dish
+3. in a large skillet , melt butter
+4. add mushrooms , mushrooms , mushrooms , mushrooms , salt , pepper , and pepper
+5. cook until tender
+6. stir in cheese
+7. spread half of the sauce mixture over the bread
+8. top with the remaining cheese
+9. top with remaining bread crumbs
+10. bake for 30 minutes",0.94,0.75,1,8,"1. cook noodles according to package directions
+2. meanwhile , melt butter in large skillet over medium heat
+3. add mushrooms , mushrooms , salt and pepper
+4. cook , stirring frequently , until tender , about 5 minutes
+5. stir in cream cheese and parmesan cheese
+6. pour sauce over noodles
+7. sprinkle with cheese
+8. bake at 350 for 30 minutes",0.99,0.75,0,8,"1. cook noodles according to package directions
+2. meanwhile, melt butter in large skillet over medium heat
+3. add mushrooms, salt and pepper
+4. cook, stirring frequently, until tender, about 5 minutes
+5. stir in cream cheese and parmesan cheese
+6. pour sauce over noodles
+7. sprinkle with cheese
+8. bake at 350 for 30 minutes"
+"bitter melon, garlic, potato, tomato",4,4,0.12,0.5,2,4,"1. place the tomatoes , tomatoes , tomatoes , and garlic in a large pot
+2. cover and cook on low for 1 hour
+3. add the tomatoes , tomatoes , and cook on low for 5 hours
+4. serve with a side",1.37,0.5,8,5,"1. in a large pot , heat the oil over medium heat
+2. add the tomatoes , tomatoes , tomatoes , tomatoes , salt and pepper
+3. cover and cook on low for 5 hours , or until potatoes are tender
+4. stir in the tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and salt
+5. cover and cook on low for 1 1 / 2 hours",1.49,0.5,0,5,"1. in a large pot, heat the oil over medium heat
+2. add the tomatoes, salt and pepper
+3. cover and cook on low for 5 hours, or until potatoes are tender
+4. stir in the tomatoes, and salt
+5. cover and cook on low for 1 / 2 hours"
+melon,1,1,0.04,0.0,0,3,"1. mix all ingredients together
+2. chill
+3. serve with tortilla chips",0.22,0.0,0,2,"1. mix all ingredients together
+2. chill and serve",0.23,0.0,0,2,"1. mix all ingredients together
+2. chill and serve"
+coconut,1,1,0.09,1.0,0,6,"1. preheat oven to 350 degrees
+2. mix all ingredients except coconut , and mix well
+3. pour into a greased bundt pan
+4. bake for 30 minutes
+5. cool cake on wire rack
+6. serve with whipped topping",2.19,1.0,0,5,"1. preheat oven to 350 degrees
+2. in a large mixing bowl , combine cake mix , oil , eggs , oil and coconut
+3. mix well
+4. pour into prepared pan
+5. bake for 30 minutes or until toothpick inserted in center comes out clean",2.21,1.0,0,5,"1. preheat oven to 350 degrees
+2. in a large mixing bowl, combine cake mix, oil, eggs, oil and coconut
+3. mix well
+4. pour into prepared pan
+5. bake for 30 minutes or until toothpick inserted in center comes out clean"
+"bean, beef, bread, cheese, chicken, chicken breast, chocolate, corn, cream, egg, onion, strawberry",12,12,0.13,0.333,0,5,"1. preheat oven to 350 degrees
+2. in a large bowl , combine cream cheese , sour cream , sour cream , sour cream , and egg
+3. stir in bread crumbs
+4. spread mixture over bread
+5. bake for 30 minutes or until bubbly",1.0,0.167,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl , combine cream cheese , cream cheese , sour cream , sour cream , sour cream , sour cream , sour cream , and sour cream
+3. pour into a greased 13 x 9 inch baking dish
+4. bake at 350 degrees for 30 minutes or until bubbly",1.01,0.167,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl, combine cream cheese, cream cheese, sour cream, sour cream, sour cream, sour cream, sour cream, and sour cream
+3. pour into a greased 13 x 9 inch baking dish
+4. bake at 350 degrees for 30 minutes or until bubbly"
+"apple, beef, bread, butter, carrot, cheese, chicken, corn, milk, spinach, strawberry, sugar, sweet potato",13,13,0.16,0.231,0,8,"1. in a large skillet , brown sugar , and brown sugar
+2. stir in apples , sugar , and cinnamon
+3. cook until meat is browned
+4. stir in apples , and cinnamon
+5. cook until meat is browned
+6. stir in apples , and sugar
+7. pour over bread
+8. bake at 350 for 30 minutes",1.36,0.308,0,9,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add brown sugar , brown sugar , and brown sugar
+4. stir to combine
+5. cook , stirring constantly , stirring constantly , until mixture begins to bubble
+6. remove from heat
+7. stir in apples , brown sugar , worcestershire sauce , worcestershire sauce , brown sugar , salt , and pepper
+8. stir in bread crumbs
+9. cover and refrigerate until ready to serve",1.5,0.308,0,9,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add brown sugar, brown sugar, and brown sugar
+4. stir to combine
+5. cook, stirring constantly, stirring constantly, until mixture begins to bubble
+6. remove from heat
+7. stir in apples, brown sugar, worcestershire sauce, worcestershire sauce, brown sugar, salt, and pepper
+8. stir in bread crumbs
+9. cover and refrigerate until ready to serve"
+"garlic, mushroom",2,2,0.42,1.0,3,11,"1. in a large pot , saute garlic , garlic , garlic , garlic , garlic , and garlic in olive oil
+2. saute garlic , garlic , garlic , and garlic until mushrooms are tender
+3. add garlic and cook for about 10 minutes
+4. add garlic and cook until mushrooms are tender
+5. add parsley and cook for 1 minute
+6. add pasta and simmer for about 30 minutes
+7. add pasta and cook for another 30 minutes
+8. add pasta and simmer for another 30 minutes
+9. add pasta and simmer for another minute
+10. add pasta and simmer for another minute
+11. serve with pasta",1.5,1.0,4,6,"1. saute garlic , garlic , garlic and garlic in olive oil
+2. saute garlic , garlic , garlic , garlic , and garlic in olive oil until mushrooms are tender
+3. add garlic , parsley , parsley , garlic , salt and pepper to taste
+4. bring to a boil
+5. reduce heat to low
+6. cover and simmer for 30 minutes or until vegetables are tender",1.79,1.0,0,6,"1. saute garlic and garlic in olive oil
+2. saute garlic, and garlic in olive oil until mushrooms are tender
+3. add garlic, parsley, garlic, salt and pepper to taste
+4. bring to a boil
+5. reduce heat to low
+6. cover and simmer for 30 minutes or until vegetables are tender"
+"bean, beef, bread, butter, chicken, flour, lime, milk, onion, potato, shrimp, sugar, tomato",13,13,0.47,0.231,0,13,"1. in a large skillet , melt butter over medium heat
+2. add onion and celery
+3. cook until tender
+4. stir in flour , salt , pepper , and cook until thickened
+5. stir in flour , and cook until thickened
+6. stir in flour and cook until thickened
+7. stir in flour and cook until thickened
+8. stir in flour and cook until thickened
+9. stir in flour and cook until thickened
+10. stir in flour and cook until thickened
+11. stir in flour and cook until thickened
+12. stir in cheese and cook until thickened
+13. serve over rice",3.21,0.154,0,13,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add flour , salt and pepper
+4. cook , stirring constantly , until meat is no longer pink , about 5 minutes
+5. stir in flour , salt and pepper
+6. cook , stirring constantly , stirring occasionally , until thickened , about 5 minutes
+7. remove from heat and set aside
+8. in a large bowl , combine flour , baking powder , salt and pepper
+9. stir in flour
+10. gradually whisk until smooth
+11. gradually stir in flour
+12. pour into prepared baking dish
+13. bake at 350 degrees for 30 minutes or until bubbly",2.92,0.154,0,13,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add flour, salt and pepper
+4. cook, stirring constantly, until meat is no longer pink, about 5 minutes
+5. stir in flour, salt and pepper
+6. cook, stirring constantly, stirring occasionally, until thickened, about 5 minutes
+7. remove from heat and set aside
+8. in a large bowl, combine flour, baking powder, salt and pepper
+9. stir in flour
+10. gradually whisk until smooth
+11. gradually stir in flour
+12. pour into prepared baking dish
+13. bake at 350 degrees for 30 minutes or until bubbly"
+mango,1,1,0.05,0.0,0,3,"1. combine all ingredients except fruit juice , and mix well
+2. pour into a tall glass
+3. garnish with a cherry",0.2,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth",0.21,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth"
+"beef, blueberry, butter, chicken, chicken breast, corn, egg, flour, milk, potato",10,10,0.17,0.2,0,10,"1. in a large skillet , melt butter over medium heat
+2. add onion and garlic
+3. cook until tender
+4. stir in flour , salt and pepper
+5. cook until thickened
+6. stir in flour , and cook until thickened
+7. stir in flour and cook until thickened
+8. stir in cheese
+9. cook until bubbly
+10. serve with crackers",1.32,0.2,0,8,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. stir in flour , salt and pepper
+4. cook , stirring occasionally , until meat is no longer pink , about 5 minutes
+5. stir in flour , baking powder , salt and pepper
+6. stir until smooth
+7. pour into a greased 13 x 13 x 13 baking dish
+8. bake at 350 for 30 minutes or until bubbly",1.32,0.2,0,8,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. stir in flour, salt and pepper
+4. cook, stirring occasionally, until meat is no longer pink, about 5 minutes
+5. stir in flour, baking powder, salt and pepper
+6. stir until smooth
+7. pour into a greased 13 x 13 x 13 baking dish
+8. bake at 350 for 30 minutes or until bubbly"
+banana,1,1,0.05,0.0,0,3,"1. mix all ingredients together
+2. pour into a greased and floured bundt pan
+3. bake at 350 degrees for 30 minutes",0.79,1.0,4,4,"1. in a small bowl , combine the bananas , bananas , bananas , banana , banana , banana , banana , bananas , bananas and bananas
+2. pour into a large serving bowl
+3. add the bananas and bananas to the banana mixture
+4. serve immediately",0.77,1.0,0,4,"1. in a small bowl, combine the bananas, banana, bananas and bananas
+2. pour into a large serving bowl
+3. add the bananas and bananas to the banana mixture
+4. serve immediately"
+"bean, beef, blueberry, butter, cheese, chicken, mushroom, onion, shrimp, spinach, strawberry, tomato",12,12,0.16,0.333,0,8,"1. in a large skillet , melt butter over medium heat
+2. add onion and cook until tender
+3. stir in flour , salt and pepper
+4. cook until mixture is thickened
+5. stir in cheese , and cook until cheese is melted
+6. stir in spinach , and cheese
+7. cook until heated through
+8. serve with crackers",3.34,0.417,0,17,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , and garlic
+4. cook until meat is no longer pink , about 5 minutes
+5. stir in tomato sauce , worcestershire sauce , salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. reduce heat to low and simmer , uncovered , for 30 minutes or until shrimp are tender
+9. remove from heat and set aside
+10. in a large skillet , melt butter in butter over medium-high heat
+11. stir in tomato sauce
+12. cook and stir until heated through , stirring occasionally , about 2 minutes
+13. stir in cream cheese , and cook until heated through , stirring frequently , about 3 minutes
+14. remove from heat and stir in cream cheese
+15. spoon sauce over noodles
+16. sprinkle with cheese
+17. serve immediately",3.4,0.417,0,17,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and garlic
+4. cook until meat is no longer pink, about 5 minutes
+5. stir in tomato sauce, worcestershire sauce, salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. reduce heat to low and simmer, uncovered, for 30 minutes or until shrimp are tender
+9. remove from heat and set aside
+10. in a large skillet, melt butter in butter over medium-high heat
+11. stir in tomato sauce
+12. cook and stir until heated through, stirring occasionally, about 2 minutes
+13. stir in cream cheese, and cook until heated through, stirring frequently, about 3 minutes
+14. remove from heat and stir in cream cheese
+15. spoon sauce over noodles
+16. sprinkle with cheese
+17. serve immediately"
+"beef, blueberry, cheese, chicken, corn, egg, flour, milk, potato, strawberry",10,10,0.26,0.4,0,11,"1. in a large skillet , brown beef , onion , celery , and garlic
+2. cook until meat is no longer pink
+3. stir in flour , salt and pepper
+4. cook until meat is no longer pink
+5. stir in flour , milk , and cheese
+6. cook until bubbly
+7. stir in flour and milk
+8. cook until thickened
+9. stir in cheese
+10. spoon into a greased 13 x 13 baking dish
+11. bake at 350 for 30 minutes or until bubbly",1.55,0.2,0,7,"1. preheat oven to 350 degrees
+2. in a large bowl , combine flour , baking powder , salt and pepper
+3. set aside
+4. in a large bowl , combine flour , baking powder , baking powder , baking powder , baking powder , salt and pepper
+5. in a large mixing bowl , combine flour , baking powder , milk , baking powder , baking powder , and milk
+6. pour into prepared baking dish
+7. bake for 30 minutes or until bubbly",1.61,0.2,0,7,"1. preheat oven to 350 degrees
+2. in a large bowl, combine flour, baking powder, salt and pepper
+3. set aside
+4. in a large bowl, combine flour, baking powder, baking powder, baking powder, baking powder, salt and pepper
+5. in a large mixing bowl, combine flour, baking powder, milk, baking powder, baking powder, and milk
+6. pour into prepared baking dish
+7. bake for 30 minutes or until bubbly"
+"bean, broccoli, garlic, mushroom, noodle",5,5,1.34,0.2,6,20,"1. cook noodles according to package directions
+2. drain
+3. add noodles , noodles , noodles , noodles , noodles , noodles , and peas
+4. cook noodles according to package directions
+5. add noodles , noodles , noodles , peas , peas , peas , peas , peas , and peas
+6. cook noodles according to package directions
+7. noodles noodles noodles noodles noodles noodles noodles noodles
+8. noodles noodles noodles noodles in a large pot of noodles
+9. add noodles noodles and noodles
+10. bring to noodles
+11. cover and cook on low for 5 hours
+12. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+13. noodles noodles noodles noodles noodles
+14. noodles noodles noodles noodles in a large saucepan
+15. add noodles noodles and noodles
+16. cook noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+17. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+18. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+19. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles
+20. noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles noodles",2.04,0.4,0,10,"1. cook noodles according to package directions
+2. in a large skillet , heat oil over medium-high heat
+3. add onion and garlic
+4. cook until vegetables are tender , about 5 minutes
+5. stir in peas and peas
+6. bring to a boil
+7. reduce heat to low
+8. cook noodles according to package directions
+9. stir in peas and peas
+10. cook noodles according to package directions",2.03,0.4,0,10,"1. cook noodles according to package directions
+2. in a large skillet, heat oil over medium-high heat
+3. add onion and garlic
+4. cook until vegetables are tender, about 5 minutes
+5. stir in peas and peas
+6. bring to a boil
+7. reduce heat to low
+8. cook noodles according to package directions
+9. stir in peas and peas
+10. cook noodles according to package directions"
+"apple, banana, bean, beef, bread, cheese, chicken, chicken breast, chocolate, egg, potato, strawberry",12,12,0.15,0.167,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the first seven ingredients
+3. pour into a greased 13 x 9 x 13 baking dish
+4. bake for 30 minutes or until the chicken is browned
+5. sprinkle with cheese
+6. bake for 30 minutes or until cheese is melted",0.53,0.167,0,4,"1. preheat oven to 350 degrees f
+2. in a large bowl , combine all ingredients except the bread crumbs , bread crumbs , and bread crumbs
+3. pour over chicken
+4. bake for 30 minutes",0.52,0.167,0,4,"1. preheat oven to 350 degrees f
+2. in a large bowl, combine all ingredients except the bread crumbs, bread crumbs, and bread crumbs
+3. pour over chicken
+4. bake for 30 minutes"
+"apple, banana, butter, carrot, cheese, chicken, flour, ham, milk, potato, sugar, sweet potato",12,12,0.2,0.417,0,9,"1. in a large pot , melt butter over medium heat
+2. add potatoes and cook until tender
+3. stir in flour , salt , and pepper
+4. cook until potatoes are tender
+5. stir in flour , and cook until thickened
+6. stir in potatoes , and cheese
+7. cook until potatoes are tender , about 5 minutes
+8. stir in apples and cheese
+9. serve with crackers",1.06,0.25,2,5,"1. preheat oven to 350 degrees
+2. in a large bowl , combine flour , sugar , baking powder , salt and pepper
+3. in a large bowl , mix together potatoes , potatoes , potatoes , potatoes , onion , and potatoes
+4. pour mixture over potatoes
+5. cover and bake for 30 minutes or until potatoes are tender",1.05,0.25,0,5,"1. preheat oven to 350 degrees
+2. in a large bowl, combine flour, sugar, baking powder, salt and pepper
+3. in a large bowl, mix together potatoes, onion, and potatoes
+4. pour mixture over potatoes
+5. cover and bake for 30 minutes or until potatoes are tender"
+bok choy,1,1,0.22,0.0,0,8,"1. in a large skillet , heat oil over medium heat
+2. add onion and cook until vegetables are tender
+3. add chicken broth and cook for 5 minutes
+4. stir in rice and cook until rice is absorbed
+5. stir in rice and cook for 5 minutes
+6. add rice and cook for 5 minutes more
+7. stir in rice and cook until rice is absorbed
+8. serve with rice",1.34,0.0,2,10,"1. cook rice according to package directions
+2. meanwhile , in a large skillet , heat oil over medium-high heat
+3. add onion and cook for 5 minutes
+4. add rice and cook for 5 minutes
+5. stir in rice and cook until rice is absorbed
+6. stir in tomatoes , tomatoes , tomatoes , tomatoes , and tomatoes
+7. bring to a boil
+8. reduce heat to low
+9. cover and cook until rice is absorbed
+10. serve with rice",1.35,0.0,0,10,"1. cook rice according to package directions
+2. meanwhile, in a large skillet, heat oil over medium-high heat
+3. add onion and cook for 5 minutes
+4. add rice and cook for 5 minutes
+5. stir in rice and cook until rice is absorbed
+6. stir in tomatoes, and tomatoes
+7. bring to a boil
+8. reduce heat to low
+9. cover and cook until rice is absorbed
+10. serve with rice"
+"chili, cucumber, garlic, onion, potato, tomato",6,6,0.06,0.0,0,3,"1. combine all ingredients except the ingredients
+2. cover and refrigerate for at least 1 hour
+3. serve with chips",0.31,0.0,0,3,"1. in a large bowl , combine all ingredients
+2. cover and refrigerate for at least 1 hour
+3. serve with chips",0.31,0.0,0,3,"1. in a large bowl, combine all ingredients
+2. cover and refrigerate for at least 1 hour
+3. serve with chips"
+"bean, beef, bread, cheese, chicken, chicken breast, chocolate, cream, egg, onion, spinach",11,11,0.89,0.364,0,22,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the first seven ingredients
+3. spread the mixture over the chicken
+4. spread the mixture on the bottom of a greased baking sheet
+5. bake for 30 minutes
+6. bake for 30 minutes or until the cheese is melted and bubbly
+7. remove from oven and let cool
+8. cut into squares
+9. cut each slice into wedges
+10. cut each slice into wedges
+11. cut each slice into wedges
+12. cut each slice into wedges
+13. place each slice of bread on a cookie sheet
+14. place each slice of bread on top of each slice of bread
+15. place each slice of bread on top of each slice of bread
+16. place seam side down on top of each slice
+17. place seam side down on top of each slice of bread
+18. place on top of the chicken on top of each slice of the chicken , then roll up
+19. place seam side down on top of cheese
+20. bake for about 30 minutes or until golden brown
+21. let stand for 5 minutes before removing from oven
+22. serve with whipped cream",1.06,0.364,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl , mix together cream cheese , cream cheese , cream cheese , eggs , and salt
+3. add to the bread crumbs and mix well
+4. pour into a greased 13x9 baking dish
+5. bake for 30 minutes or until golden brown",1.07,0.364,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl, mix together cream cheese, cream cheese, cream cheese, eggs, and salt
+3. add to the bread crumbs and mix well
+4. pour into a greased 13x9 baking dish
+5. bake for 30 minutes or until golden brown"
+"bean, beef, blueberry, butter, cheese, chicken, corn, mushroom, onion, shrimp, spinach, strawberry, tomato",13,13,0.23,0.385,0,9,"1. in a large skillet , melt butter over medium heat
+2. add onion and garlic
+3. cook until beef is no longer pink
+4. stir in flour , salt and pepper
+5. cook until mixture is no longer pink
+6. stir in broth , and cook until thickened
+7. stir in tomato sauce , and cook until sauce is thickened
+8. stir in cheese and cook until heated through
+9. serve with tortilla chips",3.51,0.231,0,15,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , and garlic
+4. cook until meat is no longer pink , about 5 minutes
+5. stir in flour , salt and pepper
+6. cook , stirring frequently , until thickened , about 3 minutes
+7. stir in cream cheese , and cheese
+8. cook until heated through , stirring occasionally , about 3 minutes
+9. remove from heat and set aside
+10. in a large skillet , melt butter in butter
+11. stir in 1 / 2 cup parmesan cheese , 1 / 2 cup cheese , 1 / 2 cup cheese , 1 / 2 cup cheese , 1 / 2 cup cheese , and 1 / 2 cup parmesan cheese
+12. spread 1 / 2 cup sauce on top
+13. top with remaining 1 / 2 cup cheese
+14. sprinkle with 1 / 2 cup cheese
+15. bake for 30 minutes or until bubbly",3.52,0.231,0,15,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and garlic
+4. cook until meat is no longer pink, about 5 minutes
+5. stir in flour, salt and pepper
+6. cook, stirring frequently, until thickened, about 3 minutes
+7. stir in cream cheese, and cheese
+8. cook until heated through, stirring occasionally, about 3 minutes
+9. remove from heat and set aside
+10. in a large skillet, melt butter in butter
+11. stir in 1 / 2 cup parmesan cheese, 1 / 2 cup cheese, 1 / 2 cup cheese, 1 / 2 cup cheese, 1 / 2 cup cheese, and 1 / 2 cup parmesan cheese
+12. spread 1 / 2 cup sauce on top
+13. top with remaining 1 / 2 cup cheese
+14. sprinkle with 1 / 2 cup cheese
+15. bake for 30 minutes or until bubbly"
+"apple, banana, bean, blueberry, butter, carrot, cheese, chicken, milk, mushroom, onion, potato, shrimp, spinach, strawberry, sugar, tomato",17,17,0.24,0.235,0,10,"1. in a large saucepan , melt butter over medium heat
+2. add onion and celery and cook until tender
+3. stir in flour , salt and pepper
+4. cook until thickened
+5. stir in flour , and cook until thickened
+6. stir in broth and cook until thickened
+7. stir in broth and cook until thickened
+8. stir in apples and cook until thickened
+9. stir in cheese and cook until heated through
+10. serve with rice",4.27,0.176,1,18,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , celery , and celery
+4. cook until vegetables are tender , about 5 minutes
+5. stir in flour , salt and pepper
+6. bring to a boil
+7. reduce heat to low , cover and simmer until vegetables are tender , about 20 minutes
+8. remove from heat and set aside
+9. in a large skillet , melt butter in butter over medium heat
+10. add onion and cook , stirring constantly , stirring constantly , until tender , about 5 minutes
+11. stir in flour , and cook , stirring constantly , stirring constantly , stirring constantly , stirring constantly until thickened , about 5 minutes
+12. remove from heat and stir in broth
+13. stir in broth
+14. bring to a boil
+15. reduce heat to low and simmer , stirring constantly , stirring occasionally , until thickened , about 5 minutes
+16. remove from heat
+17. spoon into serving bowls
+18. sprinkle with cheese",4.12,0.176,0,18,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook until vegetables are tender, about 5 minutes
+5. stir in flour, salt and pepper
+6. bring to a boil
+7. reduce heat to low, cover and simmer until vegetables are tender, about 20 minutes
+8. remove from heat and set aside
+9. in a large skillet, melt butter in butter over medium heat
+10. add onion and cook, stirring constantly, stirring constantly, until tender, about 5 minutes
+11. stir in flour, and cook, stirring constantly, stirring constantly, stirring constantly, stirring constantly until thickened, about 5 minutes
+12. remove from heat and stir in broth
+13. stir in broth
+14. bring to a boil
+15. reduce heat to low and simmer, stirring constantly, stirring occasionally, until thickened, about 5 minutes
+16. remove from heat
+17. spoon into serving bowls
+18. sprinkle with cheese"
+onion,1,1,0.37,1.0,0,13,"1. in a large skillet , brown onion , celery , onion , celery , and celery
+2. cook until vegetables are tender
+3. stir in onion , celery , and cook until vegetables are tender
+4. stir in tomatoes , tomato sauce , and salt
+5. bring to a boil
+6. reduce heat to low
+7. simmer , uncovered , for 30 minutes
+8. stir in tomato sauce , and cook until thickened
+9. stir in tomato soup , and cook until thickened
+10. stir in tomato soup , and cook until thickened
+11. stir in tomato soup , and cook until thickened
+12. stir in rice and cook until thickened
+13. serve with rice",2.85,1.0,2,14,"1. heat oven to 350 degrees
+2. in a large skillet , saute onion , celery , celery , celery , onion , celery , and celery until vegetables are tender , about 5 minutes
+3. stir in onion , celery , salt and pepper
+4. bring to a boil
+5. reduce heat to low
+6. simmer for 30 minutes or until vegetables are tender and vegetables are tender
+7. stir in tomatoes , tomato paste , onion , and salt
+8. bring to a boil
+9. reduce heat to low
+10. simmer , uncovered , uncovered , for 30 minutes or until vegetables are tender , stirring occasionally
+11. stir in onion , and cook until vegetables are tender , stirring occasionally , about 5 minutes
+12. stir in tomatoes , and bring to a boil
+13. reduce heat to low and simmer for 5 minutes or until thickened
+14. serve over rice",2.84,1.0,0,14,"1. heat oven to 350 degrees
+2. in a large skillet, saute onion, celery, onion, celery, and celery until vegetables are tender, about 5 minutes
+3. stir in onion, celery, salt and pepper
+4. bring to a boil
+5. reduce heat to low
+6. simmer for 30 minutes or until vegetables are tender and vegetables are tender
+7. stir in tomatoes, tomato paste, onion, and salt
+8. bring to a boil
+9. reduce heat to low
+10. simmer, uncovered, for 30 minutes or until vegetables are tender, stirring occasionally
+11. stir in onion, and cook until vegetables are tender, stirring occasionally, about 5 minutes
+12. stir in tomatoes, and bring to a boil
+13. reduce heat to low and simmer for 5 minutes or until thickened
+14. serve over rice"
+rib,1,1,0.2,0.0,0,9,"1. preheat oven to 400f
+2. in a large bowl , combine the chicken , garlic , salt , pepper , and pepper
+3. mix well
+4. pour over the chicken
+5. cover and cook on low for 30 minutes
+6. remove from heat
+7. add the pork chops to the skillet and cook for 5 minutes
+8. add the pork chops to the skillet and cook for 5 minutes
+9. serve over rice",0.85,0.0,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the ground beef , onion , garlic , salt , pepper , and pepper
+3. mix well
+4. pour mixture into a shallow baking dish
+5. bake for 30 minutes or until chicken is no longer pink
+6. remove from oven and let stand 5 minutes before serving",0.84,0.0,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl, combine the ground beef, onion, garlic, salt, pepper, and pepper
+3. mix well
+4. pour mixture into a shallow baking dish
+5. bake for 30 minutes or until chicken is no longer pink
+6. remove from oven and let stand 5 minutes before serving"
+meatball,1,1,0.04,0.0,0,2,"1. mix all ingredients
+2. cover and cook on low for 1 hour",0.19,0.0,0,2,"1. combine all ingredients
+2. cover and cook on low for 8 hours",0.18,0.0,0,2,"1. combine all ingredients
+2. cover and cook on low for 8 hours"
+"apple, banana, bean, blueberry, butter, carrot, cheese, chicken, ham, milk, mushroom, onion, shrimp",13,13,0.23,0.308,0,10,"1. in a large skillet , melt butter over medium heat
+2. add onion and celery and cook until tender
+3. stir in flour , salt and pepper
+4. cook until thickened
+5. stir in broth , and cook until thickened
+6. stir in broth and cook until thickened
+7. stir in broth and cook until thickened
+8. stir in apples and cook until thickened
+9. stir in cheese and cook until heated through
+10. serve with rice",6.13,0.231,5,22,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , celery , celery , and celery
+4. cook until vegetables are tender , about 5 minutes
+5. stir in flour , salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. reduce heat to low
+9. cover and simmer until vegetables are tender , about 30 minutes
+10. remove from heat and set aside
+11. in a small saucepan , melt butter in a large skillet over medium heat
+12. stir in flour and cook until thickened , stirring constantly , stirring constantly , about 5 minutes
+13. stir in broth , and cook until thickened , about 5 minutes
+14. remove from heat and set aside
+15. in a small saucepan , melt butter
+16. stir in flour , salt and pepper
+17. cook , stirring constantly until thickened , stirring constantly , stirring constantly , until thickened , about 5 minutes
+18. remove from heat
+19. stir in peas
+20. stir in 1 / 2 cup cheese , 1 / 2 cup of the remaining 1 / 2 teaspoon pepper , 1 / 2 cup cheese , 1 / 2 cup cheese , and 1 / 2 cup cheese
+21. sprinkle with remaining 1 / 2 cup cheese
+22. bake uncovered , uncovered , uncovered , uncovered , uncovered , uncovered for 30 minutes or until bubbly",6.18,0.231,0,21,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook until vegetables are tender, about 5 minutes
+5. stir in flour, salt and pepper
+6. bring to a boil
+7. reduce heat to low
+8. cover and simmer until vegetables are tender, about 30 minutes
+9. remove from heat and set aside
+10. in a small saucepan, melt butter in a large skillet over medium heat
+11. stir in flour and cook until thickened, stirring constantly, stirring constantly, about 5 minutes
+12. stir in broth, and cook until thickened, about 5 minutes
+13. remove from heat and set aside
+14. in a small saucepan, melt butter
+15. stir in flour, salt and pepper
+16. cook, stirring constantly until thickened, stirring constantly, stirring constantly, until thickened, about 5 minutes
+17. remove from heat
+18. stir in peas
+19. stir in 1 / 2 cup cheese, 1 / 2 cup of the remaining 1 / 2 teaspoon pepper, 1 / 2 cup cheese, 1 / 2 cup cheese, and 1 / 2 cup cheese
+20. sprinkle with remaining 1 / 2 cup cheese
+21. bake uncovered for 30 minutes or until bubbly"
+"bitter melon, garlic, onion, potato, tomato",5,5,0.2,0.6,4,9,"1. brown ground beef , onion , garlic , and garlic in a large pot
+2. add tomatoes , tomatoes , tomatoes , and tomato sauce
+3. simmer for 30 minutes
+4. add tomatoes , tomatoes , tomatoes , tomatoes , and tomatoes
+5. simmer for 10 minutes
+6. stir in tomatoes , tomatoes , tomatoes , and tomatoes
+7. simmer for 10 minutes
+8. stir occasionally
+9. serve with rice",4.19,0.6,11,10,"1. brown ground beef and onion in a large pot
+2. add tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , salt and pepper
+3. bring to a boil
+4. reduce heat to low
+5. simmer , uncovered , uncovered , covered , for 30 minutes or until potatoes are tender
+6. stir in tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and tomatoes
+7. bring to a boil
+8. reduce heat to low
+9. simmer , uncovered , uncovered , uncovered , for 30 minutes or until vegetables are tender
+10. stir occasionally , cover and cook for 5 minutes , stirring occasionally",4.01,0.6,0,10,"1. brown ground beef and onion in a large pot
+2. add tomatoes, salt and pepper
+3. bring to a boil
+4. reduce heat to low
+5. simmer, uncovered, covered, for 30 minutes or until potatoes are tender
+6. stir in tomatoes, and tomatoes
+7. bring to a boil
+8. reduce heat to low
+9. simmer, uncovered, for 30 minutes or until vegetables are tender
+10. stir occasionally, cover and cook for 5 minutes, stirring occasionally"
+chili,1,1,0.05,0.0,0,3,"1. mix all ingredients except the ingredients except the corn chips
+2. chill for at least 1 hour
+3. serve with tortilla chips",0.29,0.0,0,3,"1. combine all ingredients except the ingredients except the sour cream and mix well
+2. chill
+3. serve with tortilla chips",0.37,0.0,0,3,"1. combine all ingredients except the ingredients except the sour cream and mix well
+2. chill
+3. serve with tortilla chips"
+"apple, butter, carrot, cheese, chicken, flour, ham, milk, potato, sugar, sweet potato",11,11,0.19,0.273,0,10,"1. in a large saucepan , melt butter over medium heat
+2. add onion and cook until tender
+3. stir in flour , salt , and pepper
+4. cook until mixture is tender
+5. stir in flour , and cook until thickened
+6. stir in flour and cook until thickened
+7. stir in cheese
+8. cook until bubbly
+9. stir in cheese
+10. serve with crackers",1.37,0.364,0,12,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. stir in flour , salt and pepper
+4. cook , stirring occasionally , until potatoes are tender
+5. remove from heat
+6. stir in flour , salt and pepper
+7. cook , stirring constantly until thickened
+8. remove from heat
+9. stir in flour
+10. stir in cheese
+11. pour into prepared casserole dish
+12. bake for 30 minutes or until bubbly",1.36,0.364,0,12,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. stir in flour, salt and pepper
+4. cook, stirring occasionally, until potatoes are tender
+5. remove from heat
+6. stir in flour, salt and pepper
+7. cook, stirring constantly until thickened
+8. remove from heat
+9. stir in flour
+10. stir in cheese
+11. pour into prepared casserole dish
+12. bake for 30 minutes or until bubbly"
+carrot,1,1,0.58,1.0,18,15,"1. in a large pot , heat the oil and carrots
+2. add the carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , and carrots
+3. bring to a boil
+4. reduce heat to low
+5. simmer for 1 hour
+6. stir in the carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , and carrots
+7. bring to a boil
+8. reduce heat to low
+9. simmer for 5 minutes
+10. stir in carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , and carrots
+11. simmer for 5 minutes
+12. stir in carrots , carrots , carrots , carrots , carrots , carrots , and carrots
+13. cover and cook for 5 minutes
+14. uncover and cook for 5 minutes
+15. serve with rice",1.47,1.0,9,4,"1. cook carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , carrots , and carrots
+2. bring to a boil
+3. reduce heat to low
+4. cover and cook on low for 5 hours",1.48,1.0,0,4,"1. cook carrots, and carrots
+2. bring to a boil
+3. reduce heat to low
+4. cover and cook on low for 5 hours"
+corn,1,1,0.28,1.0,17,4,"1. in a large saucepan , melt the butter
+2. add corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn and corn chips
+3. stir to combine
+4. cover and bake at 350 for 30 minutes",1.36,1.0,13,3,"1. cook rice according to package directions
+2. stir in corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn , corn and corn chips
+3. bake at 350 for 30 minutes",1.37,1.0,0,3,"1. cook rice according to package directions
+2. stir in corn and corn chips
+3. bake at 350 for 30 minutes"
+cauliflower,1,1,1.22,1.0,0,6,"1. place cauliflower florets cauliflower florets cauliflower florets in a large bowl
+2. add cauliflower florets cauliflower florets cauliflower florets cauliflower florets cauliflower florets cauliflower florets cauliflower florets
+3. cauliflower cauliflower cauliflower florets cauliflower florets cauliflower cauliflower florets cauliflower florets cauliflower florets cauliflower cauliflower cauliflower florets
+4. cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower florets cauliflower cauliflower cauliflower florets cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower
+5. cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower florets cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower
+6. cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower cauliflower",6.16,1.0,62,2,"1. combine cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower florets
+2. toss cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower , cauliflower cauliflower",6.29,1.0,0,2,"1. combine cauliflower florets
+2. toss cauliflower"
+"bean, beef, butter, cheese, chicken, chicken breast, chocolate, cream, egg, onion, spinach",11,11,0.16,0.273,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the cream cheese , butter , and salt
+3. stir in the sour cream , and sour cream
+4. spread the mixture over the top
+5. bake for 30 minutes or until the crust is golden brown
+6. let stand for 5 minutes before serving",1.81,0.364,0,6,"1. preheat oven to 350 degrees f
+2. in a large bowl , mix together flour , baking powder , salt , and pepper
+3. set aside
+4. in a large bowl , mix together cream cheese , cream cheese , butter , eggs , and sour cream until well blended
+5. pour into prepared baking dish
+6. bake at 350 degrees for 30 minutes or until toothpick inserted in center comes out clean",1.71,0.364,0,6,"1. preheat oven to 350 degrees f
+2. in a large bowl, mix together flour, baking powder, salt, and pepper
+3. set aside
+4. in a large bowl, mix together cream cheese, cream cheese, butter, eggs, and sour cream until well blended
+5. pour into prepared baking dish
+6. bake at 350 degrees for 30 minutes or until toothpick inserted in center comes out clean"
+cheese,1,1,0.14,1.0,4,5,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the cheese , cheese , cheese , cheese , cheese , cheese , cheese , cheese , cheese , and parmesan cheese
+3. spread on top of cheese
+4. bake for 30 minutes or until cheese is melted
+5. serve with crackers",0.67,1.0,3,4,"1. preheat oven to 350 degrees
+2. in a large bowl , mix cream cheese , cream cheese , cheese , cheese , cheese , cheese , cheese , cheese , and parmesan cheese
+3. spread on top
+4. bake for 30 minutes or until cheese is melted",0.67,1.0,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl, mix cream cheese, cream cheese, and parmesan cheese
+3. spread on top
+4. bake for 30 minutes or until cheese is melted"
+"leek, onion, pepper, potato",4,4,0.17,0.0,3,7,"1. in a large pot , cook the carrots , carrots , carrots , carrots , carrots , and carrots
+2. cook , covered , for 5 minutes
+3. stir occasionally
+4. cover and cook on low for 5 hours
+5. stir in the carrots , carrots , carrots , and carrots
+6. cook on low for 5 hours
+7. serve with rice",1.12,0.25,4,7,"1. in a large pot , cook potatoes , carrots , carrots , carrots , carrots , carrots , carrots , carrots , and carrots
+2. cook until vegetables are tender and vegetables are tender , about 10 minutes
+3. stir in carrots , carrots , carrots , and parsley
+4. bring to a boil
+5. reduce heat to low
+6. cover and cook on low for 1 hour
+7. serve with rice",1.12,0.25,0,7,"1. in a large pot, cook potatoes, carrots, and carrots
+2. cook until vegetables are tender and vegetables are tender, about 10 minutes
+3. stir in carrots, and parsley
+4. bring to a boil
+5. reduce heat to low
+6. cover and cook on low for 1 hour
+7. serve with rice"
+"banana, bean, beef, carrot, cheese, chicken, onion, shrimp, strawberry, tomato",10,10,0.16,0.4,2,6,"1. in a large skillet , cook beef , onion , celery , celery , and celery until beef is no longer pink
+2. drain
+3. add chicken broth , and cook until meat is no longer pink
+4. stir in tomatoes , tomatoes , tomato sauce , and tomatoes
+5. cook until heated through
+6. serve with rice",2.23,0.4,7,9,"1. cook noodles according to package directions
+2. drain and set aside
+3. in a large skillet , cook beef , onion , celery , celery , celery , celery , celery , celery , celery , celery , celery , celery , and celery
+4. cook until beef is no longer pink , about 3 minutes
+5. stir in tomato sauce , tomato sauce , worcestershire sauce , worcestershire sauce , and 1 / 2 cup cheese
+6. bring to a boil
+7. reduce heat to low
+8. simmer , uncovered , uncovered , uncovered , uncovered , for 30 minutes or until sauce thickens
+9. stir in noodles , and serve",2.23,0.4,0,9,"1. cook noodles according to package directions
+2. drain and set aside
+3. in a large skillet, cook beef, onion, celery, and celery
+4. cook until beef is no longer pink, about 3 minutes
+5. stir in tomato sauce, tomato sauce, worcestershire sauce, worcestershire sauce, and 1 / 2 cup cheese
+6. bring to a boil
+7. reduce heat to low
+8. simmer, uncovered, for 30 minutes or until sauce thickens
+9. stir in noodles, and serve"
+oil,1,1,0.28,1.0,1,10,"1. heat oil in a large skillet over medium heat
+2. add oil and cook until golden brown , about 5 minutes
+3. add oil and cook until browned , about 5 minutes
+4. add oil , oil , and cook until translucent
+5. add oil and cook until fragrant , about 5 minutes
+6. add oil and cook until mixture is absorbed
+7. add oil and cook until mixture is absorbed
+8. add oil and cook until heated through , about 5 minutes
+9. add oil and cook until heated through
+10. serve hot",1.25,1.0,0,11,"1. heat oil in a large skillet over medium heat
+2. add onion , garlic , and cook for 5 minutes
+3. add oil and cook for 5 minutes
+4. add oil and cook for 5 minutes
+5. add oil and cook for 2 minutes
+6. add oil and cook for another minute
+7. add oil and cook for 1 minute
+8. add oil and cook for 1 minute
+9. add salt and pepper to taste
+10. add oil and toss to coat
+11. serve immediately",1.25,1.0,0,9,"1. heat oil in a large skillet over medium heat
+2. add onion, garlic, and cook for 5 minutes
+3. add oil and cook for 5 minutes
+4. add oil and cook for 2 minutes
+5. add oil and cook for another minute
+6. add oil and cook for 1 minute
+7. add salt and pepper to taste
+8. add oil and toss to coat
+9. serve immediately"
+"asparagus, humus, milk, pineapple",4,4,0.05,0.0,0,2,"1. mix all ingredients except the banana and pour into a greased 9x13 pan
+2. bake at 350 degrees for 30 minutes",0.45,0.0,0,4,"1. preheat oven to 350 degrees
+2. in a small bowl , combine all ingredients
+3. pour into prepared baking dish
+4. bake for 30 minutes",0.45,0.0,0,4,"1. preheat oven to 350 degrees
+2. in a small bowl, combine all ingredients
+3. pour into prepared baking dish
+4. bake for 30 minutes"
+pumpkin,1,1,0.04,0.0,0,3,"1. mix all ingredients together
+2. chill for at least 30 minutes
+3. serve with pita bread",0.57,0.0,0,4,"1. in a small bowl , whisk together the eggs , salt , and pepper
+2. pour the mixture into a shallow baking dish
+3. sprinkle with salt and pepper
+4. bake at 350 for 30 minutes",0.56,0.0,0,4,"1. in a small bowl, whisk together the eggs, salt, and pepper
+2. pour the mixture into a shallow baking dish
+3. sprinkle with salt and pepper
+4. bake at 350 for 30 minutes"
+"chili, garlic, onion, potato, tomato",5,5,0.34,0.6,5,10,"1. in a large pot , cook the onion , celery , garlic , and garlic until tender
+2. add the tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and salt
+3. bring to a boil
+4. reduce heat to low
+5. simmer , covered , for 10 minutes
+6. stir in the tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and tomatoes
+7. simmer for 30 minutes
+8. stir in the tomatoes , tomatoes , and simmer for 30 minutes
+9. stir in the tomato soup , and simmer for 5 minutes
+10. stir in the sour cream and serve with tortilla chips",1.64,0.4,5,6,"1. brown ground beef and onion in a large pot
+2. stir in tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , salt and pepper
+3. bring to a boil
+4. reduce heat to low
+5. simmer , uncovered , uncovered , for 30 minutes or until vegetables are tender
+6. serve with tortilla chips",1.63,0.4,0,6,"1. brown ground beef and onion in a large pot
+2. stir in tomatoes, salt and pepper
+3. bring to a boil
+4. reduce heat to low
+5. simmer, uncovered, for 30 minutes or until vegetables are tender
+6. serve with tortilla chips"
+"carrot, fennel, garlic, onion, pepper",5,5,0.26,0.2,4,8,"1. in a large pot , cook the carrots , carrots , carrots , carrots , carrots , and carrots
+2. cook for about 10 minutes
+3. stir occasionally , until vegetables are tender
+4. add the carrots , carrots , and carrots , and cook for 5 minutes
+5. stir in the carrots , carrots , and cook for 5 minutes
+6. stir in the carrots , and cook for 5 minutes
+7. stir in the carrots , and cook for 5 minutes
+8. serve with rice",2.65,0.8,4,9,"1. in a large pot , heat the oil over medium heat
+2. add the onion , celery , carrots , carrots , and garlic
+3. cook , stirring occasionally , until vegetables are tender , about 5 minutes
+4. add the carrots , carrots , carrots , salt , and pepper
+5. bring to a boil
+6. reduce heat to low
+7. cover and simmer , covered , for 30 minutes or until vegetables are tender
+8. stir in the carrots , carrots , carrots , carrots , and pepper
+9. cover and cook on low heat for 5 hours or until vegetables are tender",2.64,0.8,0,9,"1. in a large pot, heat the oil over medium heat
+2. add the onion, celery, carrots, and garlic
+3. cook, stirring occasionally, until vegetables are tender, about 5 minutes
+4. add the carrots, salt, and pepper
+5. bring to a boil
+6. reduce heat to low
+7. cover and simmer, covered, for 30 minutes or until vegetables are tender
+8. stir in the carrots, and pepper
+9. cover and cook on low heat for 5 hours or until vegetables are tender"
+"apple, bean, beef, bread, cheese, chicken, chicken breast, chocolate, corn, cream, egg, strawberry",12,12,0.25,0.0,0,9,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the first seven ingredients
+3. spread the mixture over the bottom of the bottom of a 9 x 13 baking dish
+4. bake for 30 minutes or until the crust is golden brown
+5. remove from oven and place the oven and bake for 30 minutes
+6. let stand for 5 minutes before removing from the oven and let cool
+7. cut into squares
+8. cut into squares
+9. cut into squares",0.79,0.333,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl , mix together the ground beef , cream cheese , sugar , eggs , and salt
+3. mix well
+4. spread the mixture over the top
+5. bake for 30 minutes or until golden brown",0.78,0.333,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl, mix together the ground beef, cream cheese, sugar, eggs, and salt
+3. mix well
+4. spread the mixture over the top
+5. bake for 30 minutes or until golden brown"
+noodle,1,1,1.2,1.0,60,2,"1. cook noodles noodles according to package directions
+2. drain noodles noodles noodles noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles , noodles , noodles , noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles noodles , noodles , noodles noodles , noodles , noodles noodles , noodles noodles",6.01,1.0,60,2,"1. cook noodles noodles according to package directions
+2. drain noodles noodles noodles noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles , noodles noodles , noodles",6.12,1.0,0,2,"1. cook noodles according to package directions
+2. drain noodles"
+"eggplant, fennel, ginger, mushroom, tomato, yogurt",6,6,0.27,0.167,4,10,"1. in a large pot , heat oil over medium heat
+2. add onion and cook until tender
+3. add tomatoes , tomatoes , tomatoes , tomatoes , and tomatoes
+4. cook , stirring , until vegetables are tender
+5. stir in tomatoes , tomatoes , tomatoes , tomatoes , and parsley
+6. cook until rice is absorbed
+7. stir in tomatoes and tomatoes
+8. cook until rice is absorbed , about 3 minutes
+9. stir in tomatoes and tomatoes and cook until heated through
+10. serve with rice",2.4,0.167,6,13,"1. cook pasta according to package directions
+2. meanwhile , in a large skillet , heat oil over medium-high heat
+3. add onion , garlic , and cook for 5 minutes
+4. add tomatoes and cook , stirring , until vegetables are tender , about 3 minutes
+5. stir in tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and parsley
+6. bring to a boil
+7. reduce heat to low
+8. cover and simmer , uncovered , uncovered , for 10 minutes or until vegetables are tender
+9. stir in tomatoes , tomatoes , tomatoes , tomatoes , tomatoes , and parsley
+10. bring to a boil
+11. reduce heat to low
+12. cover and simmer , uncovered , for 10 minutes or until rice is absorbed
+13. serve",2.4,0.167,0,13,"1. cook pasta according to package directions
+2. meanwhile, in a large skillet, heat oil over medium-high heat
+3. add onion, garlic, and cook for 5 minutes
+4. add tomatoes and cook, stirring, until vegetables are tender, about 3 minutes
+5. stir in tomatoes, and parsley
+6. bring to a boil
+7. reduce heat to low
+8. cover and simmer, uncovered, for 10 minutes or until vegetables are tender
+9. stir in tomatoes, and parsley
+10. bring to a boil
+11. reduce heat to low
+12. cover and simmer, uncovered, for 10 minutes or until rice is absorbed
+13. serve"
+"banana, bean, butter, carrot, cheese, chicken, cream, flour, milk, onion, spinach, strawberry, sugar, sweet potato, tomato",15,15,0.31,0.333,0,13,"1. in a large saucepan , melt butter over medium heat
+2. add onion and cook until tender
+3. stir in flour , salt and pepper
+4. cook until mixture is thickened
+5. stir in flour , baking powder , and cook until thickened
+6. stir in flour , and cook until thickened
+7. stir in flour and cook until thickened
+8. stir in flour and cook until thickened
+9. stir in cheese and cook until thickened
+10. stir in cream cheese
+11. spoon into serving bowls
+12. sprinkle with cheese
+13. bake at 350 for 30 minutes",1.58,0.267,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl , cream butter and sugar until light and fluffy
+3. add flour , baking powder , salt and pepper
+4. stir in flour , baking powder and salt and pepper
+5. pour into prepared baking dish
+6. bake for 30 minutes or until golden brown",1.55,0.267,0,6,"1. preheat oven to 350 degrees
+2. in a large bowl, cream butter and sugar until light and fluffy
+3. add flour, baking powder, salt and pepper
+4. stir in flour, baking powder and salt and pepper
+5. pour into prepared baking dish
+6. bake for 30 minutes or until golden brown"
+"apple, banana, cucumber, orange, tomato",5,5,0.03,0.0,0,3,"1. combine all ingredients
+2. chill
+3. serve with fruit",0.29,0.0,0,2,"1. in a small bowl , combine all ingredients
+2. cover and refrigerate for at least 1 hour",0.29,0.0,0,2,"1. in a small bowl, combine all ingredients
+2. cover and refrigerate for at least 1 hour"
+"beef, butter, carrot, cheese, chocolate, egg, lime, milk, mushroom, potato, sugar",11,11,0.16,0.455,0,7,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the ground beef , butter , sugar , and salt
+3. stir in the flour
+4. pour into a greased casserole dish
+5. bake for 30 minutes or until the potatoes are tender
+6. sprinkle with cheese
+7. bake for 30 minutes or until bubbly",1.68,0.273,0,7,"1. preheat oven to 350 degrees
+2. in a large mixing bowl , mix together the ground beef , butter , eggs , and 1 / 2 cup of the ground beef
+3. set aside
+4. in a large bowl , combine the flour , baking powder , baking powder , salt , baking powder , baking powder , and salt
+5. mix well
+6. pour mixture into prepared baking dish
+7. bake at 350 degrees for 30 minutes or until bubbly",1.71,0.273,0,7,"1. preheat oven to 350 degrees
+2. in a large mixing bowl, mix together the ground beef, butter, eggs, and 1 / 2 cup of the ground beef
+3. set aside
+4. in a large bowl, combine the flour, baking powder, baking powder, salt, baking powder, baking powder, and salt
+5. mix well
+6. pour mixture into prepared baking dish
+7. bake at 350 degrees for 30 minutes or until bubbly"
+"bitter melon, chili, garlic, potato",4,4,0.12,0.5,0,8,"1. place potatoes in a large pot
+2. cover with water
+3. cover and cook on low for about 30 minutes
+4. drain
+5. add potatoes , garlic , and garlic
+6. cook on low for about 30 minutes
+7. stir occasionally
+8. serve with mashed potatoes",1.39,0.5,0,6,"1. in a large pot , heat the oil over medium heat
+2. add the garlic , and cook until the potatoes are tender , about 5 minutes
+3. add the garlic , and cook until the potatoes are tender , about 5 minutes
+4. add the salt and pepper to taste and cook until the potatoes are tender , about 5 minutes
+5. add the garlic and cook for about 5 minutes , until the potatoes are tender , about 5 minutes
+6. serve with mashed potatoes",1.39,0.5,0,5,"1. in a large pot, heat the oil over medium heat
+2. add the garlic, and cook until the potatoes are tender, about 5 minutes
+3. add the salt and pepper to taste and cook until the potatoes are tender, about 5 minutes
+4. add the garlic and cook for about 5 minutes, until the potatoes are tender, about 5 minutes
+5. serve with mashed potatoes"
+"banana, beef, butter, carrot, cheese, chicken, corn, cream, lime, onion, potato, shrimp, spinach, sugar, tomato",15,15,0.16,0.2,1,6,"1. in a large skillet , brown beef , onion , celery , celery , and celery
+2. cook until meat is tender , about 5 minutes
+3. stir in flour , salt and pepper
+4. cook , stirring occasionally , until mixture is thickened
+5. stir in cheese , and cook until heated through
+6. serve with rice",4.79,0.267,5,14,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , and celery
+4. cook , stirring frequently , until vegetables are tender , about 5 minutes
+5. remove from heat and set aside
+6. in a large skillet , melt butter over medium heat
+7. stir in flour , and cook , stirring constantly , stirring constantly , stirring occasionally , until thickened , about 5 minutes
+8. stir in flour , salt , and pepper
+9. cook , stirring constantly , until thickened , about 5 minutes
+10. remove from heat
+11. stir in tomato sauce , 1 / 2 cup cheese , 1 / 2 cup cheese , and remaining 1 / 2 cup of the remaining 1 / 2 cup of the remaining 1 / 2 cup of the remaining 1 / 2 cup of the reserved sauce
+12. spoon the mixture into the prepared baking dish
+13. sprinkle with 1 / 2 cup cheese
+14. bake , uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , uncovered , for 30 minutes or until heated through",4.79,0.267,0,14,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook, stirring frequently, until vegetables are tender, about 5 minutes
+5. remove from heat and set aside
+6. in a large skillet, melt butter over medium heat
+7. stir in flour, and cook, stirring constantly, stirring constantly, stirring occasionally, until thickened, about 5 minutes
+8. stir in flour, salt, and pepper
+9. cook, stirring constantly, until thickened, about 5 minutes
+10. remove from heat
+11. stir in tomato sauce, 1 / 2 cup cheese, 1 / 2 cup cheese, and remaining 1 / 2 cup of the remaining 1 / 2 cup of the remaining 1 / 2 cup of the remaining 1 / 2 cup of the reserved sauce
+12. spoon the mixture into the prepared baking dish
+13. sprinkle with 1 / 2 cup cheese
+14. bake, uncovered, for 30 minutes or until heated through"
+"tempeh, tofu",2,2,0.05,0.0,0,2,"1. place the orange juice in a blender and blend until smooth
+2. pour into a pitcher and serve",0.19,0.0,0,1,1. put all ingredients in a blender and blend until smooth,0.19,0.0,0,1,1. put all ingredients in a blender and blend until smooth
+"egg, milk, sugar",3,3,0.34,1.0,0,13,"1. preheat oven to 350 degrees
+2. in a large bowl , combine sugar , eggs , milk , and salt
+3. stir in sugar
+4. pour into prepared pan
+5. bake for 30 minutes or until toothpick inserted in center comes out clean
+6. cool in pan for 10 minutes
+7. remove from pan and cool completely
+8. in a small bowl , combine sugar , eggs , milk , and vanilla extract
+9. pour into prepared pan
+10. bake at 350 degrees for 30 minutes or until toothpick inserted in center comes out clean
+11. cool completely
+12. cool completely
+13. cut into squares",1.62,1.0,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl , beat eggs , milk and sugar until well blended
+3. stir in sugar and vanilla
+4. pour into prepared pan
+5. bake for 30 minutes or until toothpick inserted in center comes out clean",1.62,1.0,0,5,"1. preheat oven to 350 degrees f
+2. in a large bowl, beat eggs, milk and sugar until well blended
+3. stir in sugar and vanilla
+4. pour into prepared pan
+5. bake for 30 minutes or until toothpick inserted in center comes out clean"
+"beef, blueberry, butter, carrot, cheese, egg, lime, milk, potato, sugar, tomato",11,11,0.18,0.455,0,7,"1. preheat oven to 350 degrees
+2. in a large bowl , combine the ground beef , butter , sugar , and salt
+3. stir in the butter
+4. pour into a greased casserole dish
+5. bake for 30 minutes or until the potatoes are tender
+6. sprinkle with the remaining cheese
+7. bake for 30 minutes or until the top is golden brown",1.66,0.273,1,8,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. stir in flour , brown sugar , salt and pepper
+4. cook , stirring occasionally , until meat is no longer pink , about 5 minutes
+5. remove from heat
+6. stir in flour , baking powder , salt and pepper
+7. pour into prepared baking dish
+8. bake uncovered , uncovered , at 350 degrees for 30 minutes or until potatoes are tender",1.64,0.273,0,8,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. stir in flour, brown sugar, salt and pepper
+4. cook, stirring occasionally, until meat is no longer pink, about 5 minutes
+5. remove from heat
+6. stir in flour, baking powder, salt and pepper
+7. pour into prepared baking dish
+8. bake uncovered, at 350 degrees for 30 minutes or until potatoes are tender"
+"blueberry, bread, butter, carrot, chicken, chicken breast, egg, potato, shrimp, sweet potato, tomato",11,11,0.22,0.182,3,11,"1. in a large skillet , melt butter over medium heat
+2. add chicken and cook until browned
+3. add chicken , celery , celery , and celery
+4. cook until vegetables are tender
+5. stir in parsley , parsley , parsley , parsley , and parsley
+6. bring to a boil
+7. reduce heat to low
+8. simmer for 30 minutes
+9. stir in parsley and parsley
+10. cook until heated through
+11. serve with rice",3.25,0.273,1,12,"1. preheat oven to 350 degrees f
+2. in a large bowl , combine flour , baking powder , salt , and pepper
+3. in a small bowl , mix together the flour , baking powder , salt and pepper
+4. in a small bowl , mix together the bread crumbs , and pepper
+5. pour the mixture over the chicken
+6. cover and refrigerate for at least 1 hour
+7. preheat oven to 400 degrees f
+8. in a large skillet , melt the butter over medium-high heat
+9. add the butter and cook until golden brown , about 3 minutes per side
+10. remove from heat and stir in the chicken broth , parsley , parsley , parsley , and parsley
+11. pour the chicken mixture into the prepared baking dish
+12. bake for 30 minutes , or until the chicken is golden brown",3.23,0.273,0,12,"1. preheat oven to 350 degrees f
+2. in a large bowl, combine flour, baking powder, salt, and pepper
+3. in a small bowl, mix together the flour, baking powder, salt and pepper
+4. in a small bowl, mix together the bread crumbs, and pepper
+5. pour the mixture over the chicken
+6. cover and refrigerate for at least 1 hour
+7. preheat oven to 400 degrees f
+8. in a large skillet, melt the butter over medium-high heat
+9. add the butter and cook until golden brown, about 3 minutes per side
+10. remove from heat and stir in the chicken broth, parsley, and parsley
+11. pour the chicken mixture into the prepared baking dish
+12. bake for 30 minutes, or until the chicken is golden brown"
+"melon, pawpaw",2,2,0.03,0.0,0,2,"1. combine all ingredients
+2. chill until ready to serve",0.14,0.0,0,2,"1. mix all ingredients together
+2. chill and serve",0.14,0.0,0,2,"1. mix all ingredients together
+2. chill and serve"
+"avocado, leek, pineapple, yogurt",4,4,0.03,0.0,0,3,"1. combine all ingredients
+2. chill for 1 hour
+3. serve with a cherry",0.21,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth",0.21,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth"
+"avocado, banana, kiwi, leek, pineapple",5,5,0.03,0.2,0,3,"1. combine all ingredients
+2. chill for 1 hour
+3. serve with pineapple",0.75,0.2,2,2,"1. combine all ingredients except pineapple juice , pineapple juice , pineapple juice , pineapple juice , pineapple juice , pineapple juice , pineapple , pineapple juice , pineapple juice , pineapple juice , pineapple juice , pineapple juice , pineapple , pineapple , and pineapple juice
+2. chill",0.76,0.2,0,2,"1. combine all ingredients except pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple juice, pineapple, and pineapple juice
+2. chill"
+peach,1,1,0.03,0.0,0,2,"1. combine all ingredients
+2. chill for at least 1 hour",0.18,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth",0.18,0.0,0,2,"1. combine all ingredients in a blender
+2. blend until smooth"
+orange,1,1,0.22,1.0,0,5,"1. in a large bowl , combine the orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , and orange juice
+2. stir to combine
+3. pour mixture into a greased and floured 9 x 13 inch baking dish
+4. bake at 350 for 30 minutes or until golden brown
+5. serve warm",0.93,1.0,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl , combine orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , orange juice , and orange juice
+3. stir to combine
+4. cover and refrigerate for at least 1 hour",0.93,1.0,0,4,"1. preheat oven to 350 degrees
+2. in a large bowl, combine orange juice, orange juice, orange juice, orange juice, orange juice, orange juice, orange juice, orange juice, orange juice, orange juice, orange juice, and orange juice
+3. stir to combine
+4. cover and refrigerate for at least 1 hour"
+"apple, banana, blueberry, butter, carrot, cheese, chicken, flour, milk, mushroom, onion, potato, shrimp, spinach, strawberry, sugar, tomato",17,17,0.23,0.294,0,10,"1. in a large skillet , melt butter over medium heat
+2. add onion and celery and cook until tender
+3. stir in flour , salt and pepper
+4. cook until thickened
+5. stir in flour , and cook until thickened
+6. stir in flour and cook until thickened
+7. stir in flour and cook until thickened
+8. stir in apples and cook until thickened
+9. stir in cheese and cook until heated through
+10. serve with crackers",4.3,0.294,1,21,"1. preheat oven to 350 degrees
+2. in a large skillet , melt butter over medium heat
+3. add onion , celery , celery , celery , and celery
+4. cook until vegetables are tender , about 5 minutes
+5. stir in flour , salt and pepper
+6. bring to a boil
+7. reduce heat to low and simmer for 20 minutes or until apples are tender
+8. remove from heat and set aside
+9. in a large skillet , melt butter over medium heat
+10. stir in flour
+11. cook , stirring constantly , stirring constantly , until thickened , about 5 minutes
+12. stir in flour , salt and pepper
+13. stir in apples
+14. cook until thickened , stirring constantly , stirring constantly , stirring constantly , stirring constantly , stirring constantly , until thickened
+15. stir in apples , and cook until thickened , about 5 minutes
+16. remove from heat and set aside
+17. in a small bowl , combine flour , salt and pepper
+18. stir in cheese
+19. spoon mixture into prepared baking dish
+20. sprinkle with cheese
+21. bake at 350 degrees for 30 minutes or until bubbly",4.35,0.294,0,21,"1. preheat oven to 350 degrees
+2. in a large skillet, melt butter over medium heat
+3. add onion, celery, and celery
+4. cook until vegetables are tender, about 5 minutes
+5. stir in flour, salt and pepper
+6. bring to a boil
+7. reduce heat to low and simmer for 20 minutes or until apples are tender
+8. remove from heat and set aside
+9. in a large skillet, melt butter over medium heat
+10. stir in flour
+11. cook, stirring constantly, stirring constantly, until thickened, about 5 minutes
+12. stir in flour, salt and pepper
+13. stir in apples
+14. cook until thickened, stirring constantly, stirring constantly, stirring constantly, stirring constantly, stirring constantly, until thickened
+15. stir in apples, and cook until thickened, about 5 minutes
+16. remove from heat and set aside
+17. in a small bowl, combine flour, salt and pepper
+18. stir in cheese
+19. spoon mixture into prepared baking dish
+20. sprinkle with cheese
+21. bake at 350 degrees for 30 minutes or until bubbly"
+radish,1,1,0.1,0.0,0,4,"1. place the orange juice , orange juice , orange juice , orange juice , orange juice , and orange juice in a bowl
+2. toss to coat
+3. chill for at least 1 hour
+4. serve with orange wedges",0.54,0.0,0,3,"1. in a large bowl , combine the orange juice , orange juice , orange juice , orange juice , orange juice , and orange juice
+2. stir to combine
+3. cover and refrigerate until ready to serve",0.54,0.0,0,3,"1. in a large bowl, combine the orange juice, orange juice, orange juice, orange juice, orange juice, and orange juice
+2. stir to combine
+3. cover and refrigerate until ready to serve"
+"banana, blueberry, butter, carrot, cheese, chicken, corn, cream, lime, onion, shrimp, strawberry, sugar",13,13,0.3,0.462,0,8,"1. in a large saucepan , melt the butter over medium heat
+2. add the chicken and cook until the onion is translucent
+3. add the chicken and cook until the chicken is tender
+4. add the chicken broth and cook until the chicken broth and stir until the sugar dissolves
+5. stir in the cream cheese and the cream cheese and the orange juice
+6. stir until the cream and the cream cheese is melted
+7. pour the cream mixture into the prepared crust and bake at 350 for 30 minutes
+8. serve immediately",1.29,0.308,0,6,"1. preheat oven to 350 degrees f
+2. in a large bowl , cream butter and sugar until light and fluffy
+3. add cream cheese , cream cheese and cream cheese
+4. stir until well blended
+5. pour into prepared baking dish
+6. bake for 30 minutes or until golden brown",1.29,0.308,0,6,"1. preheat oven to 350 degrees f
+2. in a large bowl, cream butter and sugar until light and fluffy
+3. add cream cheese, cream cheese and cream cheese
+4. stir until well blended
+5. pour into prepared baking dish
+6. bake for 30 minutes or until golden brown"

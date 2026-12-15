@@ -36,7 +36,12 @@ def run(image, conf, weights, save_dir=None):
         print("No ingredients found - try a lower --conf or a clearer photo.")
         return
     print(f"\nRecipe ({GENERATOR}):")
-    print(generate(ingredients))
+    recipe = generate(ingredients)
+    print(recipe)
+    if GENERATOR == "transformer":
+        known = recipe_model.known_ingredients(ingredients)
+        used = round(recipe_model.coverage(known, recipe) * len(known))
+        print(f"\nIngredients used in the recipe: {used}/{len(known)}")
 
 
 def main():
